@@ -80,7 +80,7 @@ fn lgce_zero_flow(
           let p = probabilities[j * classes + a]
           let target = if binary {
             li(labels[j])
-          } else if labels[j] == Double::from_int(a) {
+          } else if labels[j] == a.to_double() {
             lint(1)
           } else {
             lint(0)
@@ -267,7 +267,7 @@ fn lgce_flow(
           ("mean", ljarray(mean)),
           ("variance", ljarray(variance)),
           ("train_expected_loss", ljarray(losses)),
-          ("ode_steps", @json.Json::number(Double::from_int(steps))),
+          ("ode_steps", @json.Json::number(steps.to_double())),
           ("one_step_local_error_bound", lj(local_error)),
           ("initialization_mean_remainder_bound", lj(mean_error)),
           ("initialization_second_remainder_bound", lj(remainder_second)),
@@ -297,7 +297,7 @@ fn lgce_flow(
           },
         ),
       ),
-      ("classes", @json.Json::number(Double::from_int(classes))),
+      ("classes", @json.Json::number(classes.to_double())),
       ("points", @json.Json::array(points)),
       (
         "certificate",

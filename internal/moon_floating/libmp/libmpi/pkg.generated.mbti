@@ -1,0 +1,251 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "001-Elsa/moonlimit/internal/moon_floating/libmp/libmpi"
+
+import {
+  "001-Elsa/moonlimit/internal/moon_floating/libmp/mpc",
+  "001-Elsa/moonlimit/internal/moon_floating/libmp/mpf",
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn mpc_scalar_mul_mpi_matrix(@mpc.RawMpc, RawMpiMatrix, prec? : Int32) -> RawMpciMatrix raise MpiError
+
+pub fn mpci_abs(RawMpci, Int32) -> RawMpi raise MpiError
+
+pub fn mpci_add(RawMpci, RawMpci, Int32) -> RawMpci
+
+pub fn mpci_arg(RawMpci, Int32) -> RawMpi
+
+pub fn mpci_contains_mpf(RawMpci, @mpf.RawMpf, @mpf.RawMpf) -> Bool
+
+pub fn mpci_cos(RawMpci, Int32) -> RawMpci raise MpiError
+
+pub fn mpci_div(RawMpci, RawMpci, Int32) -> RawMpci raise MpiError
+
+pub fn mpci_exp(RawMpci, Int32) -> RawMpci raise MpiError
+
+pub fn mpci_factorial(RawMpci, Int32) -> RawMpci raise MpiError
+
+pub fn mpci_from_mpc(@mpc.RawMpc) -> RawMpci
+
+pub fn mpci_gamma(RawMpci, Int32) -> RawMpci raise MpiError
+
+pub fn mpci_log(RawMpci, Int32) -> RawMpci raise MpiError
+
+pub fn mpci_loggamma(RawMpci, Int32) -> RawMpci raise MpiError
+
+pub fn mpci_make(RawMpi, RawMpi) -> RawMpci
+
+pub fn mpci_matrix(Int32, cols? : Int32, fill? : RawMpci) -> RawMpciMatrix raise MpiError
+
+pub fn mpci_matrix_copy(RawMpciMatrix) -> RawMpciMatrix
+
+pub fn mpci_matrix_from_mpc_scalar(@mpc.RawMpc) -> RawMpciMatrix
+
+pub fn mpci_matrix_from_mpi_matrix(RawMpiMatrix) -> RawMpciMatrix
+
+pub fn mpci_matrix_from_scalar(RawMpci) -> RawMpciMatrix
+
+pub fn mpci_matrix_mul_scalar(RawMpciMatrix, RawMpci, prec? : Int32) -> RawMpciMatrix raise MpiError
+
+pub fn mpci_mul(RawMpci, RawMpci, Int32) -> RawMpci raise MpiError
+
+pub fn mpci_neg(RawMpci, Int32) -> RawMpci
+
+pub let mpci_one : RawMpci
+
+pub fn mpci_pos(RawMpci, Int32) -> RawMpci
+
+pub fn mpci_pow(RawMpci, RawMpci, Int32) -> RawMpci raise MpiError
+
+pub fn mpci_pow_int(RawMpci, Int32, Int32) -> RawMpci raise MpiError
+
+pub fn mpci_rgamma(RawMpci, Int32) -> RawMpci raise MpiError
+
+pub fn mpci_scalar_mul_matrix(RawMpci, RawMpciMatrix, prec? : Int32) -> RawMpciMatrix raise MpiError
+
+pub fn mpci_scalar_mul_mpi_matrix(RawMpci, RawMpiMatrix, prec? : Int32) -> RawMpciMatrix raise MpiError
+
+pub fn mpci_sin(RawMpci, Int32) -> RawMpci raise MpiError
+
+pub fn mpci_square(RawMpci, Int32) -> RawMpci raise MpiError
+
+pub fn mpci_sub(RawMpci, RawMpci, Int32) -> RawMpci
+
+pub let mpci_zero : RawMpci
+
+pub fn mpf_scalar_mul_mpi_matrix(@mpf.RawMpf, RawMpiMatrix, prec? : Int32) -> RawMpiMatrix raise MpiError
+
+pub fn mpi_abs(RawMpi, prec? : Int32) -> RawMpi
+
+pub fn mpi_add(RawMpi, RawMpi, prec? : Int32) -> RawMpi
+
+pub fn mpi_atan(RawMpi, Int32) -> RawMpi
+
+pub fn mpi_atan2(RawMpi, RawMpi, Int32) -> RawMpi
+
+pub fn mpi_cos(RawMpi, Int32) -> RawMpi raise MpiError
+
+pub fn mpi_cos_sin(RawMpi, Int32) -> (RawMpi, RawMpi) raise MpiError
+
+pub fn mpi_cosh_sinh(RawMpi, Int32) -> (RawMpi, RawMpi) raise MpiError
+
+pub fn mpi_cot(RawMpi, Int32) -> RawMpi raise MpiError
+
+pub fn mpi_delta(RawMpi, Int32) -> @mpf.RawMpf
+
+pub fn mpi_div(RawMpi, RawMpi, Int32) -> RawMpi raise MpiError
+
+pub fn mpi_div_mpf(RawMpi, @mpf.RawMpf, Int32) -> RawMpi raise MpiError
+
+pub fn mpi_eq(RawMpi, RawMpi) -> Bool
+
+pub fn mpi_exp(RawMpi, Int32) -> RawMpi
+
+pub fn mpi_eye(Int32) -> RawMpiMatrix raise MpiError
+
+pub fn mpi_factorial(RawMpi, Int32) -> RawMpi raise MpiError
+
+pub fn mpi_from_mpf(@mpf.RawMpf) -> RawMpi
+
+pub fn mpi_from_str(String, prec? : Int32) -> RawMpi raise MpiError
+
+pub fn mpi_gamma(RawMpi, Int32) -> RawMpi raise MpiError
+
+pub fn mpi_ge(RawMpi, RawMpi) -> Bool raise MpiError
+
+pub fn mpi_gt(RawMpi, RawMpi) -> Bool raise MpiError
+
+pub fn mpi_le(RawMpi, RawMpi) -> Bool raise MpiError
+
+pub fn mpi_log(RawMpi, Int32) -> RawMpi raise MpiError
+
+pub fn mpi_loggamma(RawMpi, Int32) -> RawMpi raise MpiError
+
+pub fn mpi_lt(RawMpi, RawMpi) -> Bool raise MpiError
+
+pub fn mpi_make(@mpf.RawMpf, @mpf.RawMpf) -> RawMpi
+
+pub fn mpi_matrix(Int32, cols? : Int32, fill? : RawMpi) -> RawMpiMatrix raise MpiError
+
+pub fn mpi_matrix_add(RawMpiMatrix, RawMpiMatrix, prec? : Int32) -> RawMpiMatrix raise MpiError
+
+pub fn mpi_matrix_add_scalar(RawMpiMatrix, RawMpi, prec? : Int32) -> RawMpiMatrix raise MpiError
+
+pub fn mpi_matrix_copy(RawMpiMatrix) -> RawMpiMatrix
+
+pub fn mpi_matrix_from_mpf_rows(ArrayView[Array[@mpf.RawMpf]]) -> RawMpiMatrix raise MpiError
+
+pub fn mpi_matrix_from_rows(ArrayView[Array[RawMpi]]) -> RawMpiMatrix raise MpiError
+
+pub fn mpi_matrix_from_scalar(RawMpi) -> RawMpiMatrix
+
+pub fn mpi_matrix_mul(RawMpiMatrix, RawMpiMatrix, prec? : Int32) -> RawMpiMatrix raise MpiError
+
+pub fn mpi_matrix_mul_mpc_scalar(RawMpiMatrix, @mpc.RawMpc, prec? : Int32) -> RawMpciMatrix raise MpiError
+
+pub fn mpi_matrix_mul_mpci_scalar(RawMpiMatrix, RawMpci, prec? : Int32) -> RawMpciMatrix raise MpiError
+
+pub fn mpi_matrix_mul_mpf_scalar(RawMpiMatrix, @mpf.RawMpf, prec? : Int32) -> RawMpiMatrix raise MpiError
+
+pub fn mpi_matrix_mul_scalar(RawMpiMatrix, RawMpi, prec? : Int32) -> RawMpiMatrix raise MpiError
+
+pub fn mpi_mid(RawMpi, Int32) -> @mpf.RawMpf
+
+pub fn mpi_mul(RawMpi, RawMpi, prec? : Int32) -> RawMpi raise MpiError
+
+pub fn mpi_mul_mpf(RawMpi, @mpf.RawMpf, Int32) -> RawMpi raise MpiError
+
+pub fn mpi_ne(RawMpi, RawMpi) -> Bool
+
+pub fn mpi_neg(RawMpi, prec? : Int32) -> RawMpi
+
+pub let mpi_one : RawMpi
+
+pub fn mpi_ones(Int32, cols? : Int32) -> RawMpiMatrix raise MpiError
+
+pub fn mpi_overlap(RawMpi, RawMpi) -> Bool
+
+pub fn mpi_pi(Int32) -> RawMpi
+
+pub fn mpi_pos(RawMpi, Int32) -> RawMpi
+
+pub fn mpi_pow(RawMpi, RawMpi, Int32) -> RawMpi raise MpiError
+
+pub fn mpi_pow_int(RawMpi, Int32, Int32) -> RawMpi raise MpiError
+
+pub fn mpi_rgamma(RawMpi, Int32) -> RawMpi raise MpiError
+
+pub fn mpi_scalar_mul_matrix(RawMpi, RawMpiMatrix, prec? : Int32) -> RawMpiMatrix raise MpiError
+
+pub fn mpi_shift(RawMpi, Int32) -> RawMpi
+
+pub fn mpi_sin(RawMpi, Int32) -> RawMpi raise MpiError
+
+pub fn mpi_sqrt(RawMpi, Int32) -> RawMpi raise MpiError
+
+pub fn mpi_square(RawMpi, prec? : Int32) -> RawMpi raise MpiError
+
+pub fn mpi_str(RawMpi, Int32) -> String raise MpiError
+
+pub fn mpi_sub(RawMpi, RawMpi, prec? : Int32) -> RawMpi
+
+pub fn mpi_tan(RawMpi, Int32) -> RawMpi raise MpiError
+
+pub fn mpi_to_str(RawMpi, dps? : Int32) -> String raise MpiError
+
+pub fn mpi_to_str_opts(RawMpi, dps? : Int32, mode? : String, use_spaces? : Bool, error_dps? : Int32, left_bracket? : String, right_bracket? : String, base? : Int32, binary_exp? : Bool) -> String raise MpiError
+
+pub let mpi_zero : RawMpi
+
+pub fn mpi_zeros(Int32, cols? : Int32) -> RawMpiMatrix raise MpiError
+
+// Errors
+#derive(Eq, @debug.Debug)
+pub(all) suberror MpiError {
+  ValueError(String)
+  DomainError(String)
+  ParseError(String)
+  UnsupportedError(String)
+  UnorderedError(String)
+}
+pub impl Show for MpiError
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub struct RawMpci {
+  real : RawMpi
+  imag : RawMpi
+}
+pub impl Show for RawMpci
+
+#derive(Eq, @debug.Debug)
+pub struct RawMpciMatrix {
+  rows : Int32
+  cols : Int32
+  data : Array[RawMpci]
+}
+pub fn RawMpciMatrix::get(Self, Int32, Int32) -> RawMpci raise MpiError
+pub impl Show for RawMpciMatrix
+
+#derive(Eq, @debug.Debug)
+pub struct RawMpi {
+  lo : @mpf.RawMpf
+  hi : @mpf.RawMpf
+}
+pub impl Show for RawMpi
+
+#derive(Eq, @debug.Debug)
+pub struct RawMpiMatrix {
+  rows : Int32
+  cols : Int32
+  data : Array[RawMpi]
+}
+pub fn RawMpiMatrix::get(Self, Int32, Int32) -> RawMpi raise MpiError
+pub fn RawMpiMatrix::set(Self, Int32, Int32, RawMpi) -> Unit raise MpiError
+pub fn RawMpiMatrix::tolist(Self) -> Array[Array[RawMpi]]
+pub impl Show for RawMpiMatrix
+
+// Type aliases
+
+// Traits

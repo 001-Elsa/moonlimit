@@ -83,8 +83,8 @@ fn lgnonnegative(j : @json.Json, key : String, default : Double) -> LI {
 
 ///|
 fn lgint(j : @json.Json, key : String, default : Int32) -> Int32 {
-  let value = optional_number(j, key, Double::from_int(default))
-  if !value.is_finite() || value != Double::from_int(value.to_int()) {
+  let value = optional_number(j, key, default.to_double())
+  if !value.is_finite() || value != value.to_int().to_double() {
     abort("integer required for " + key)
   }
   value.to_int()
@@ -102,7 +102,7 @@ fn lgparse(
     optional_string(limit, "order", "") != "topological" ||
     dimension < 1 ||
     dimension > 16 ||
-    optional_number(limit, "head_dimension", 1.0) != Double::from_int(dimension) {
+    optional_number(limit, "head_dimension", 1.0) != dimension.to_double() {
     abort(
       "limit requires infinite channels, infinite heads, fixed integer head dimension 1..16, and topological order",
     )

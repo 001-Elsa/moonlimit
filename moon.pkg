@@ -1,6 +1,6 @@
 import {
   "moonbitlang/core/math",
   "moonbitlang/core/json",
-  "CAIMEOX/moon_floating/libmp/mpf",
-  "CAIMEOX/moon_floating/libmp/libmpi" @mpi,
+  "001-Elsa/moonlimit/internal/moon_floating/libmp/mpf",
+  "001-Elsa/moonlimit/internal/moon_floating/libmp/libmpi" @mpi,
 }

@@ -378,9 +378,9 @@ pub fn scan_critical(
   }
   let points : Array[CriticalPoint] = []
   let intervals : Array[CriticalInterval] = []
-  let spacing = (high - low) / Double::from_int(count - 1)
+  let spacing = (high - low) / (count - 1).to_double()
   for i = 0; i < count; i = i + 1 {
-    let scale = low + Double::from_int(i) * spacing
+    let scale = low + i.to_double() * spacing
     points.push(
       fixed_point_and_radius(
         initial, steps, scale, attention_tolerance, max_points,

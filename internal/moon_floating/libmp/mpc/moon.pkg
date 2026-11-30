@@ -1,0 +1,11 @@
+import {
+  "moonbitlang/core/debug",
+  "001-Elsa/moonlimit/internal/moon_floating/libmp/mpf",
+  "001-Elsa/moonlimit/internal/moon_floating/libmp/libelefun",
+  "001-Elsa/moonlimit/internal/moon_floating/libmp/libhyper",
+  "001-Elsa/moonlimit/internal/moon_floating/libmp/gammazeta",
+}
+
+// Preserve upstream syntax while supporting both released compiler generations.
+
+warnings = "-deprecated-deprecated_syntax-test_unqualified_package"

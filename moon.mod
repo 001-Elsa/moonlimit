@@ -11,7 +11,7 @@
 
 name = "001-Elsa/moonlimit"
 
-version = "0.2.2"
+version = "0.2.3"
 
 readme = "README.mbt.md"
 
@@ -24,7 +24,3 @@ keywords = [ "nngp", "ntk", "infinite-width", "kernel-dynamics" ]
 preferred_target = "wasm"
 
 description = "Compile neural architectures into infinite-width NNGP, grouped NTK, kernel dynamics and critical-region enclosures."
-
-import {
-  "CAIMEOX/moon_floating@0.3.1",
-}

@@ -6,10 +6,10 @@
 
 ## 安装与快速开始
 
-需要 MoonBit **0.10.20+65efd5b93** 编译器（对应 moon 0.1.20261104）与 Node.js（建议 22）；独立验证还需要 Python 3.12 与 NumPy。当前依赖 moon_floating 0.3.1 在最新 1.0.0-rc1 编译器下有 Debug 方法兼容错误，因此本项目与 CI 固定使用已验证工具链，不宣称兼容所有最新版本。官方安装脚本支持指定版本：
+需要 MoonBit **1.0.0-rc1+3c0520448** 编译器（对应 moon 0.1.20261126）与 Node.js（建议 22）；独立验证还需要 Python 3.12 与 NumPy。项目内置 moon_floating 0.3.1 的兼容修正版，修复新版编译器下的 Debug 方法调用；原数值算法保持不变。官方安装脚本支持指定版本：
 
 ```sh
-curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash -s -- '0.10.20+65efd5b93'
+curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash -s -- '1.0.0-rc1+3c0520448'
 export PATH="$HOME/.moon/bin:$PATH"
 moon version --all
 ```

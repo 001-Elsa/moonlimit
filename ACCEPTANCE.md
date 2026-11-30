@@ -1,13 +1,13 @@
 # moonlimit 提交验收
 
-本文件为当前发布候选 **0.2.2** 的复现与验收入口。主求解 API 与 0.2.1 相同；0.2.2 补齐安装说明、CI、工具链兼容说明、CLI 路径修复、公开 API 回归与提交材料。
+本文件为当前发布候选 **0.2.3** 的复现与验收入口。主求解 API 与 0.2.1 相同；0.2.2 补齐安装说明、CI、工具链兼容说明、CLI 路径修复、公开 API 回归与提交材料。
 
 ## 环境
 
-- MoonBit 编译器：`0.10.20+65efd5b93`，moon `0.1.20261104`。
-- 直接依赖：`CAIMEOX/moon_floating@0.3.1`；许可证和用途见 [THIRD_PARTY.md](THIRD_PARTY.md)。
+- MoonBit 编译器：`1.0.0-rc1+3c0520448`，moon `0.1.20261126`。
+- 内置依赖：`CAIMEOX/moon_floating@0.3.1` 的兼容修正版；许可证和用途见 [THIRD_PARTY.md](THIRD_PARTY.md)。
 - CLI / 独立验证：Node.js，Python + NumPy；CI 使用 Node 22、Python 3.12、NumPy 2.2.6。
-- 最新 MoonBit 1.0.0-rc1 与该依赖的 Debug 方法不兼容，安装命令见 README，不宣称已适配最新编译器。
+- 0.2.3 修复依赖的 Debug 方法调用，适配 MoonBit 1.0.0-rc1 的在线文档构建；数值算法保持不变。
 
 ## 提交前检查
 
@@ -17,11 +17,12 @@ moon fmt --check
 moon check --target all --deny-warn
 moon test --target all --deny-warn
 moon info
+moon doc
 moon package
 ./validate.sh
 ```
 
-本机已执行：格式检查、全后端无警告检查、包生成成功；`wasm`、`wasm-gc`、`js`、`native` **各 26 项测试全部通过，共 104 项**。`all` 指该工具链上述四个默认测试后端，不额外宣称 LLVM 测试结果。
+本机已执行：格式检查、全后端无警告检查、包生成成功；`wasm`、`wasm-gc`、`js`、`native` **各 297 项测试全部通过，共 1,188 项（含内置依赖原有测试；主项目仍为每后端 26 项）**。`all` 指该工具链上述四个默认测试后端，不额外宣称 LLVM 测试结果。
 
 本机 macOS 默认 SDK 27.0 含当前 C 链接器不认识的架构，原生链接首次失败；使用已安装的兼容 SDK 后通过：
 

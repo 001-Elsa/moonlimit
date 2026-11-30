@@ -1,0 +1,67 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "001-Elsa/moonlimit/internal/moon_floating/libmp/gammazeta"
+
+import {
+  "001-Elsa/moonlimit/internal/moon_floating/libmp/mpf",
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn mpf_altzeta(@mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise GammaZetaError
+
+pub fn mpf_apery(Int32, @mpf.RoundMode) -> @mpf.RawMpf
+
+pub fn mpf_bernoulli(Int32, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise GammaZetaError
+
+pub fn mpf_bernoulli_huge(Int32, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise GammaZetaError
+
+pub fn mpf_catalan(Int32, @mpf.RoundMode) -> @mpf.RawMpf
+
+pub fn mpf_euler(Int32, @mpf.RoundMode) -> @mpf.RawMpf
+
+pub fn mpf_factorial(Int32, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise GammaZetaError
+
+pub fn mpf_fibonacci(@mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf
+
+pub fn mpf_gamma(@mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise GammaZetaError
+
+pub fn mpf_gamma_int(Int32, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise GammaZetaError
+
+pub fn mpf_glaisher(Int32, @mpf.RoundMode) -> @mpf.RawMpf
+
+pub fn mpf_harmonic(@mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise GammaZetaError
+
+pub fn mpf_khinchin(Int32, @mpf.RoundMode) -> @mpf.RawMpf
+
+pub fn mpf_loggamma(@mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise GammaZetaError
+
+pub fn mpf_mertens(Int32, @mpf.RoundMode) -> @mpf.RawMpf
+
+pub fn mpf_psi(Int32, @mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise GammaZetaError
+
+pub fn mpf_psi0(@mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise GammaZetaError
+
+pub fn mpf_rgamma(@mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise GammaZetaError
+
+pub fn mpf_twinprime(Int32, @mpf.RoundMode) -> @mpf.RawMpf
+
+pub fn mpf_zeta(@mpf.RawMpf, Int32, @mpf.RoundMode, alt? : Bool) -> @mpf.RawMpf raise GammaZetaError
+
+pub fn mpf_zeta_int(Int32, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise GammaZetaError
+
+pub fn mpf_zetasum(@mpf.RawMpf, Int32, @mpf.RoundMode, start? : Int32, terms? : Int32) -> @mpf.RawMpf
+
+// Errors
+#derive(Eq, @debug.Debug)
+pub(all) suberror GammaZetaError {
+  ValueError(String)
+  DomainError(String)
+  PoleError(String)
+}
+pub impl Show for GammaZetaError
+
+// Types and methods
+
+// Type aliases
+
+// Traits

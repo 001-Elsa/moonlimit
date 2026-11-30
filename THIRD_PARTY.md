@@ -6,11 +6,11 @@
 
 | 名称 | 来源与许可证 | 使用范围 |
 | --- | --- | --- |
-| CAIMEOX/moon_floating 0.3.1 | [源码](https://github.com/CAIMEOX/mbmath) · Apache-2.0 | 通过 Mooncakes 引入 libmp/mpf、libmp/libmpi；复用高精度数值、外向舍入和初等函数。未把这部分作为本项目独立贡献。 |
+| CAIMEOX/moon_floating 0.3.1 | [源码](https://github.com/CAIMEOX/mbmath) · Apache-2.0 | 在 internal/moon_floating 内置 libmp 依赖闭包，保留原许可证，仅修复 Debug 方法兼容性；复用高精度数值、外向舍入和初等函数。未把这部分作为本项目独立贡献。 |
 | MoonBit core | [源码](https://github.com/moonbitlang/core) · Apache-2.0 | math、json、env 等标准库接口，由 MoonBit 工具链提供。 |
 | NumPy | [源码及许可证](https://github.com/numpy/numpy/blob/main/LICENSE.txt) · BSD-3-Clause，二进制发行版另含其随附第三方声明 | 仅用于独立谱解、RK4 和有限宽采样验证；不参与 MoonBit 主求解、不随本仓库分发。CI 固定为 2.2.6。 |
 
-依赖通过包管理器或工具链获取，保留原发行物的许可证；本仓库没有重新许可第三方代码。分发包含依赖的构建产物时，须一并保留依赖许可证和其附带的 NOTICE。当前直接依赖的许可证可在本地 `.mooncakes/CAIMEOX/moon_floating/LICENSE` 核查。
+内置依赖来自 Mooncakes 0.3.1 发布包，保留原发行物的许可证；本仓库没有重新许可第三方代码。分发包含依赖的构建产物时，须一并保留依赖许可证和其附带的 NOTICE。当前直接依赖的许可证可在本地 `internal/moon_floating/LICENSE` 核查。
 
 ## 数据、生成文件与 AI 辅助
 

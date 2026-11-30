@@ -90,7 +90,7 @@ fn lgderivation(node : LGNode) -> @json.Json {
       ("rule", @json.Json::string(rule)),
       ("applicability_proof", @json.Json::string(proof)),
       ("joint_gaussian_coordinates", @json.Json::boolean(node.gaussian)),
-      ("positions", @json.Json::number(Double::from_int(node.positions))),
+      ("positions", @json.Json::number(node.positions.to_double())),
     ]),
   )
 }
@@ -208,7 +208,7 @@ fn lgcritical_grid(c : LGCompiler, config : @json.Json) -> @json.Json {
       ("single_parameter_cover", @json.Json::array(singles)),
       ("two_parameter_surface_cover", @json.Json::array(grid)),
       ("no_coverage_gaps", @json.Json::boolean(true)),
-      ("refinement_depth", @json.Json::number(Double::from_int(refinement))),
+      ("refinement_depth", @json.Json::number(refinement.to_double())),
       ("epsilon", @json.Json::number(epsilon)),
       (
         "scope",
@@ -405,8 +405,8 @@ pub fn compile_final_json(input : String) -> String {
       if !binary &&
         (
           label < 0.0 ||
-          label >= Double::from_int(classes) ||
-          label != Double::from_int(label.to_int())
+          label >= classes.to_double() ||
+          label != label.to_int().to_double()
         ) {
         abort("multiclass labels must be class indices")
       }

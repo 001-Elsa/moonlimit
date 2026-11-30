@@ -61,7 +61,7 @@ fn squared_mean_trajectory(
 ) -> Array[Double] {
   let size = s.n
   let state = Array::make(size, 0.0)
-  let dt = time / Double::from_int(steps)
+  let dt = time / steps.to_double()
   for step_index = 0; step_index < steps; step_index = step_index + 1 {
     let k1 = squared_mean_derivative(state, s.ntk, train_count, labels)
     let v2 = Array::make(size, 0.0)

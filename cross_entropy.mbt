@@ -52,7 +52,7 @@ fn cross_entropy_trajectory(
 ) -> Array[Double] {
   let state = initial.copy()
   let size = state.length()
-  let dt = time / Double::from_int(steps)
+  let dt = time / steps.to_double()
   for step_index = 0; step_index < steps; step_index = step_index + 1 {
     let k1 = cross_entropy_derivative(state, ntk, train_count, labels)
     let s2 = Array::make(size, 0.0)
@@ -132,15 +132,11 @@ fn cross_entropy_ensemble(
     let test_mean = Array::make(size - train_count, 0.0)
     let test_variance = Array::make(size - train_count, 0.0)
     for i = 0; i < size; i = i + 1 {
-      let m = if time == 0.0 {
-        0.0
-      } else {
-        mean[i] / Double::from_int(sample_count)
-      }
+      let m = if time == 0.0 { 0.0 } else { mean[i] / sample_count.to_double() }
       let raw = if time == 0.0 {
         s.cov[i * size + i]
       } else {
-        second[i] / Double::from_int(sample_count) - m * m
+        second[i] / sample_count.to_double() - m * m
       }
       if raw < min_raw_variance {
         min_raw_variance = raw
@@ -148,7 +144,7 @@ fn cross_entropy_ensemble(
       if i < train_count {
         train_mean[i] = m
         train_variance[i] = if raw > 0.0 { raw } else { 0.0 }
-        train_loss[i] = loss_sum[i] / Double::from_int(sample_count)
+        train_loss[i] = loss_sum[i] / sample_count.to_double()
       } else {
         test_mean[i - train_count] = m
         test_variance[i - train_count] = if raw > 0.0 { raw } else { 0.0 }

@@ -1,0 +1,52 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "001-Elsa/moonlimit/internal/moon_floating/libmp/libhyper"
+
+import {
+  "001-Elsa/moonlimit/internal/moon_floating/libmp/mpf",
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn mpf_agm(@mpf.RawMpf, @mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise LibHyperError
+
+pub fn mpf_agm1(@mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise LibHyperError
+
+pub fn mpf_besseljn(Int32, @mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf
+
+pub fn mpf_ci(@mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise LibHyperError
+
+pub fn mpf_ci_si(@mpf.RawMpf, Int32, @mpf.RoundMode, which? : Int32) -> (@mpf.RawMpf, @mpf.RawMpf)
+
+pub fn mpf_ci_si_taylor(@mpf.RawMpf, Int32, which? : Int32) -> @mpf.RawMpf
+
+pub fn mpf_e1(@mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise LibHyperError
+
+pub fn mpf_ei(@mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf
+
+pub fn mpf_ellipe(@mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise LibHyperError
+
+pub fn mpf_ellipk(@mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf raise LibHyperError
+
+pub fn mpf_erf(@mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf
+
+pub fn mpf_erfc(@mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf
+
+pub fn mpf_expint(Int32, @mpf.RawMpf, Int32, @mpf.RoundMode, gamma? : Bool) -> @mpf.RawMpf raise LibHyperError
+
+pub fn mpf_si(@mpf.RawMpf, Int32, @mpf.RoundMode) -> @mpf.RawMpf
+
+// Errors
+#derive(Eq, @debug.Debug)
+pub(all) suberror LibHyperError {
+  ValueError(String)
+  DomainError(String)
+  PoleError(String)
+  ComplexResult(String)
+}
+pub impl Show for LibHyperError
+
+// Types and methods
+
+// Type aliases
+
+// Traits

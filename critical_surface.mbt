@@ -76,16 +76,15 @@ pub fn scan_critical_surface(
   epsilon : Double,
 ) -> CriticalSurface {
   let cells : Array[CriticalSurfaceCell] = []
-  let feature_step = (feature_high - feature_low) /
-    Double::from_int(feature_cells)
+  let feature_step = (feature_high - feature_low) / feature_cells.to_double()
   let attention_step = (attention_high - attention_low) /
-    Double::from_int(attention_cells)
+    attention_cells.to_double()
   for i = 0; i < feature_cells; i = i + 1 {
-    let fl = feature_low + Double::from_int(i) * feature_step
-    let fh = feature_low + Double::from_int(i + 1) * feature_step
+    let fl = feature_low + i.to_double() * feature_step
+    let fh = feature_low + (i + 1).to_double() * feature_step
     for j = 0; j < attention_cells; j = j + 1 {
-      let al = attention_low + Double::from_int(j) * attention_step
-      let ah = attention_low + Double::from_int(j + 1) * attention_step
+      let al = attention_low + j.to_double() * attention_step
+      let ah = attention_low + (j + 1).to_double() * attention_step
       let lower = homogeneous_gain(two_scale_steps(steps, fl, al), 1.0)
       let upper = homogeneous_gain(two_scale_steps(steps, fh, ah), 1.0)
       let margin = epsilon + 1.0e-12 * (1.0 + absd(upper))

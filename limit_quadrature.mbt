@@ -427,11 +427,8 @@ fn lgattention_refine(
             "adaptive Gaussian box integration intersected with analytic moment enclosure",
           ),
         ),
-        ("cells", @json.Json::number(Double::from_int(cells.length()))),
-        (
-          "standard_normal_dimension",
-          @json.Json::number(Double::from_int(dimension)),
-        ),
+        ("cells", @json.Json::number(cells.length().to_double())),
+        ("standard_normal_dimension", @json.Json::number(dimension.to_double())),
         ("tail_probability_upper", lj(tail_probability)),
         ("error_is_bound", @json.Json::boolean(true)),
       ]),

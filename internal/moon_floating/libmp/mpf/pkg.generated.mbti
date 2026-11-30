@@ -1,0 +1,157 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "001-Elsa/moonlimit/internal/moon_floating/libmp/mpf"
+
+import {
+  "moonbitlang/core/bigint",
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn _internal_keep_parse_format_size() -> Unit
+
+pub let finf : RawMpf
+
+pub let fnan : RawMpf
+
+pub let fninf : RawMpf
+
+pub let fnone : RawMpf
+
+pub let fone : RawMpf
+
+pub fn format_mpf(RawMpf, String, dps? : Int32) -> String raise MpfError
+
+pub fn from_int(Int32) -> RawMpf
+
+pub fn from_man_exp(@bigint.BigInt, Int32, Int32, RoundMode) -> RawMpf
+
+pub fn from_str(String, prec? : Int32, rnd? : RoundMode) -> RawMpf raise MpfError
+
+pub let fzero : RawMpf
+
+pub fn is_finite(RawMpf) -> Bool
+
+pub fn is_inf(RawMpf) -> Bool
+
+pub fn is_nan(RawMpf) -> Bool
+
+pub fn is_zero(RawMpf) -> Bool
+
+pub fn mpf_abs(RawMpf, Int32, RoundMode) -> RawMpf
+
+pub fn mpf_add(RawMpf, RawMpf, Int32, RoundMode) -> RawMpf
+
+pub fn mpf_ceil(RawMpf, Int32, RoundMode) -> RawMpf
+
+pub fn mpf_cmp(RawMpf, RawMpf) -> Int32
+
+pub fn mpf_div(RawMpf, RawMpf, Int32, RoundMode) -> RawMpf raise MpfError
+
+pub fn mpf_eq(RawMpf, RawMpf) -> Bool
+
+pub fn mpf_floor(RawMpf, Int32, RoundMode) -> RawMpf
+
+pub fn mpf_frac(RawMpf, Int32, RoundMode) -> RawMpf
+
+pub fn mpf_frexp(RawMpf) -> (RawMpf, Int32) raise MpfError
+
+pub fn mpf_ge(RawMpf, RawMpf) -> Bool
+
+pub fn mpf_gt(RawMpf, RawMpf) -> Bool
+
+pub fn mpf_hash(RawMpf) -> Int32
+
+pub fn mpf_hypot(RawMpf, RawMpf, Int32, RoundMode) -> RawMpf raise MpfError
+
+pub fn mpf_le(RawMpf, RawMpf) -> Bool
+
+pub fn mpf_lt(RawMpf, RawMpf) -> Bool
+
+pub fn mpf_min_max(ArrayView[RawMpf]) -> (RawMpf, RawMpf) raise MpfError
+
+pub fn mpf_mod(RawMpf, RawMpf, Int32, RoundMode) -> RawMpf raise MpfError
+
+pub fn mpf_mul(RawMpf, RawMpf, Int32, RoundMode) -> RawMpf
+
+pub fn mpf_mul_int(RawMpf, Int32, Int32, RoundMode) -> RawMpf
+
+pub fn mpf_neg(RawMpf, Int32, RoundMode) -> RawMpf
+
+pub fn mpf_nint(RawMpf, Int32, RoundMode) -> RawMpf
+
+pub fn mpf_perturb(RawMpf, Int32, Int32, RoundMode) -> RawMpf
+
+pub fn mpf_pos(RawMpf, Int32, RoundMode) -> RawMpf
+
+pub fn mpf_pow_int(RawMpf, Int32, Int32, RoundMode) -> RawMpf raise MpfError
+
+pub fn mpf_rand(Int32) -> RawMpf
+
+pub fn mpf_rdiv_int(Int32, RawMpf, Int32, RoundMode) -> RawMpf raise MpfError
+
+pub fn mpf_round_int(RawMpf, RoundMode) -> RawMpf
+
+pub fn mpf_shift(RawMpf, Int32) -> RawMpf
+
+pub fn mpf_sign(RawMpf) -> Int32
+
+pub fn mpf_sqrt(RawMpf, Int32, RoundMode) -> RawMpf raise MpfError
+
+pub fn mpf_sub(RawMpf, RawMpf, Int32, RoundMode) -> RawMpf
+
+pub fn mpf_sum(ArrayView[RawMpf], Int32, RoundMode, absolute? : Bool) -> RawMpf
+
+pub fn normalize(Int32, @bigint.BigInt, Int32, Int32, Int32, RoundMode) -> RawMpf
+
+pub let round_ceiling : RoundMode
+
+pub let round_down : RoundMode
+
+pub let round_floor : RoundMode
+
+pub let round_nearest : RoundMode
+
+pub let round_up : RoundMode
+
+pub fn to_str(RawMpf) -> String raise MpfError
+
+pub fn to_str_opts(RawMpf, dps? : Int32, base? : Int32, binary_exp? : Bool) -> String raise MpfError
+
+// Errors
+#derive(Eq, @debug.Debug)
+pub(all) suberror MpfError {
+  ValueError(String)
+  DomainError(String)
+  DivisionByZero(String)
+  ParseError(String)
+  FormatError(String)
+  UnsupportedError(String)
+}
+pub impl Show for MpfError
+
+// Types and methods
+#derive(Eq)
+type ParseState
+
+#derive(Eq, @debug.Debug)
+pub struct RawMpf {
+  sign : Int32
+  man : @bigint.BigInt
+  exp : Int32
+  bc : Int32
+}
+pub impl Show for RawMpf
+
+#derive(Eq, @debug.Debug)
+pub enum RoundMode {
+  Nearest
+  Floor
+  Ceiling
+  Up
+  Down
+}
+pub impl Show for RoundMode
+
+// Type aliases
+
+// Traits

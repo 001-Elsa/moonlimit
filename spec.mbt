@@ -33,7 +33,7 @@ fn optional_number(j : @json.Json, key : String, default : Double) -> Double {
 
 ///|
 fn optional_int(j : @json.Json, key : String, default : Int32) -> Int32 {
-  optional_number(j, key, Double::from_int(default)).to_int()
+  optional_number(j, key, default.to_double()).to_int()
 }
 
 ///|
@@ -318,8 +318,8 @@ fn jstate(s : KernelState) -> @json.Json {
   let m = s.n * s.t
   @json.Json::object(
     Map([
-      ("samples", @json.Json::number(Double::from_int(s.n))),
-      ("positions", @json.Json::number(Double::from_int(s.t))),
+      ("samples", @json.Json::number(s.n.to_double())),
+      ("positions", @json.Json::number(s.t.to_double())),
       ("nngp", jmatrix(s.cov, m)),
       ("ntk", jmatrix(s.ntk, m)),
     ]),
@@ -427,7 +427,7 @@ fn jderivation(kind : String, family : String, index : Int32) -> @json.Json {
   }
   @json.Json::object(
     Map([
-      ("index", @json.Json::number(Double::from_int(index))),
+      ("index", @json.Json::number(index.to_double())),
       ("operator", @json.Json::string(kind)),
       ("weight_family", @json.Json::string(family)),
       ("covariance_rule", @json.Json::string(covariance)),
@@ -470,7 +470,7 @@ pub fn run_json(input : String) -> String {
       "supported limit is infinite channels and heads with head dimension one or two",
     )
   }
-  if number_member(limit, "head_dimension") != Double::from_int(head_dim) {
+  if number_member(limit, "head_dimension") != head_dim.to_double() {
     abort("head_dimension must be an integer")
   }
   let samples : Array[Array[Array[Double]]] = try! @json.from_json(
@@ -914,10 +914,10 @@ pub fn run_json(input : String) -> String {
     Some(result) =>
       @json.Json::object(
         Map([
-          ("ode_steps", @json.Json::number(Double::from_int(result.ode_steps))),
+          ("ode_steps", @json.Json::number(result.ode_steps.to_double())),
           (
             "quadrature_points",
-            @json.Json::number(Double::from_int(result.quadrature_points)),
+            @json.Json::number(result.quadrature_points.to_double()),
           ),
           ("ode_step_delta", @json.Json::number(result.ode_step_delta)),
           ("quadrature_delta", @json.Json::number(result.quadrature_delta)),

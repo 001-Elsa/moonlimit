@@ -1,0 +1,192 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "001-Elsa/moonlimit/internal/moon_floating/libmp/mpc"
+
+import {
+  "001-Elsa/moonlimit/internal/moon_floating/libmp/mpf",
+  "moonbitlang/core/bigint",
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn from_parts(@mpf.RawMpf, @mpf.RawMpf) -> RawMpc
+
+pub fn mpc_abs(RawMpc, Int32, @mpf.RoundMode) -> @mpf.RawMpf
+
+pub fn mpc_acos(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_acosh(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_add(RawMpc, RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_add_mpf(RawMpc, @mpf.RawMpf, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_agm(RawMpc, RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_agm1(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_altzeta(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_arg(RawMpc, Int32, @mpf.RoundMode) -> @mpf.RawMpf
+
+pub fn mpc_asin(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_asinh(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_atan(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_atanh(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_besseljn(Int32, RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_cbrt(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_ceil(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_ci(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_ci_si_taylor(@mpf.RawMpf, @mpf.RawMpf, Int32, which? : Int32) -> RawMpc
+
+pub fn mpc_conjugate(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_cos(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_cos_pi(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_cos_sin(RawMpc, Int32, @mpf.RoundMode) -> (RawMpc, RawMpc)
+
+pub fn mpc_cos_sin_pi(RawMpc, Int32, @mpf.RoundMode) -> (RawMpc, RawMpc)
+
+pub fn mpc_cosh(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_div(RawMpc, RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_div_mpf(RawMpc, @mpf.RawMpf, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_e1(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_ei(RawMpc, Int32, @mpf.RoundMode) -> RawMpc raise MpcError
+
+pub fn mpc_ellipe(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_ellipk(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_exp(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_expj(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_expjpi(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_factorial(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_fibonacci(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_floor(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_frac(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_gamma(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_harmonic(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_hash(RawMpc) -> Int32
+
+pub fn mpc_is_inf(RawMpc) -> Bool
+
+pub fn mpc_is_infnan(RawMpc) -> Bool
+
+pub fn mpc_is_nonzero(RawMpc) -> Bool
+
+pub fn mpc_ln(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_log(RawMpc, Int32, @mpf.RoundMode) -> RawMpc raise MpcError
+
+pub fn mpc_loggamma(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_mpf_div(@mpf.RawMpf, RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_mpf_sub(@mpf.RawMpf, RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_mul(RawMpc, RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_mul_int(RawMpc, Int32, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_mul_mpf(RawMpc, @mpf.RawMpf, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_neg(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_nint(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_nthroot(RawMpc, Int32, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_nthroot_fixed(@bigint.BigInt, @bigint.BigInt, Int32, Int32) -> (@bigint.BigInt, @bigint.BigInt)
+
+pub fn mpc_pos(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_pow(RawMpc, RawMpc, Int32, @mpf.RoundMode) -> RawMpc raise MpcError
+
+pub fn mpc_pow_int(RawMpc, Int32, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_pow_mpf(RawMpc, @mpf.RawMpf, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_psi(Int32, RawMpc, Int32, @mpf.RoundMode) -> RawMpc raise MpcError
+
+pub fn mpc_psi0(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_reciprocal(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_rgamma(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_shift(RawMpc, Int32) -> RawMpc
+
+pub fn mpc_si(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_sin(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_sin_pi(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_sinh(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_sqrt(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_square(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_sub(RawMpc, RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_sub_mpf(RawMpc, @mpf.RawMpf, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_tan(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_tanh(RawMpc, Int32, @mpf.RoundMode) -> RawMpc
+
+pub fn mpc_to_complex(RawMpc, dps? : Int32) -> (String, String)
+
+pub fn mpc_to_str(RawMpc, dps? : Int32) -> String
+
+pub fn mpc_zeta(RawMpc, Int32, @mpf.RoundMode, alt? : Bool) -> RawMpc
+
+pub fn mpc_zetasum(RawMpc, Int32, @mpf.RoundMode, start? : Int32, terms? : Int32) -> RawMpc
+
+pub fn one() -> RawMpc
+
+pub fn zero() -> RawMpc
+
+// Errors
+#derive(Eq, @debug.Debug)
+pub(all) suberror MpcError {
+  ValueError(String)
+  DomainError(String)
+  PoleError(String)
+}
+pub impl Show for MpcError
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub struct RawMpc {
+  real : @mpf.RawMpf
+  imag : @mpf.RawMpf
+}
+pub impl Show for RawMpc
+
+// Type aliases
+
+// Traits

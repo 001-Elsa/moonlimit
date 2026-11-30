@@ -47,7 +47,7 @@ pub fn input_kernel(samples : Array[Array[Array[Double]]]) -> KernelState {
           for c = 0; c < d; c = c + 1 {
             v = v + samples[a][p][c] * samples[b][q][c]
           }
-          put(s, s.cov, idx(s, a, p), idx(s, b, q), v / Double::from_int(d))
+          put(s, s.cov, idx(s, a, p), idx(s, b, q), v / d.to_double())
         }
       }
     }
@@ -80,9 +80,9 @@ pub fn conv1d(
           }
           let i = idx(s, a, p)
           let j = idx(s, b, q)
-          let v = wvar * c / Double::from_int(width) + bvar
+          let v = wvar * c / width.to_double() + bvar
           put(out, out.cov, i, j, v)
-          put(out, out.ntk, i, j, v + wvar * h / Double::from_int(width))
+          put(out, out.ntk, i, j, v + wvar * h / width.to_double())
         }
       }
     }
@@ -142,7 +142,7 @@ pub fn residual(
 ///|
 pub fn mean_pool(s : KernelState) -> KernelState {
   let out = KernelState::new(s.n, 1)
-  let denom = Double::from_int(s.t * s.t)
+  let denom = (s.t * s.t).to_double()
   for a = 0; a < s.n; a = a + 1 {
     for b = 0; b < s.n; b = b + 1 {
       let mut c = 0.0

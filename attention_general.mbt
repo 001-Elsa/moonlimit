@@ -21,7 +21,7 @@ fn integrate_masked_attention(
   let kscale = Double::sqrt(config.kvar)
   let qbscale = Double::sqrt(config.qbias)
   let kbscale = Double::sqrt(config.kbias)
-  let head_scale = 1.0 / Double::sqrt(Double::from_int(d))
+  let head_scale = 1.0 / Double::sqrt(d.to_double())
   for sample = 1; sample <= points; sample = sample + 1 {
     let q = Array::make(d * m, 0.0)
     let k = Array::make(d * m, 0.0)
@@ -148,7 +148,7 @@ fn integrate_masked_attention(
       }
     }
   }
-  let factor = 1.0 / Double::from_int(points)
+  let factor = 1.0 / points.to_double()
   for u = 0; u < m; u = u + 1 {
     for v = u; v < m; v = v + 1 {
       let ix = u * m + v

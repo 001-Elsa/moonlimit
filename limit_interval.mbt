@@ -161,9 +161,9 @@ fn lsmall(x : LI, tolerance : LI) -> Bool {
 fn ldyadic(x : @mpf.RawMpf) -> @json.Json {
   @json.Json::object(
     Map([
-      ("sign", @json.Json::number(Double::from_int(x.sign))),
+      ("sign", @json.Json::number(x.sign.to_double())),
       ("mantissa", @json.Json::string(x.man.to_string())),
-      ("exponent2", @json.Json::number(Double::from_int(x.exp))),
+      ("exponent2", @json.Json::number(x.exp.to_double())),
     ]),
   )
 }

@@ -1,25 +1,25 @@
 [
   {
     "command": [
-      "/Users/hanzhen09/.moon/bin/moon",
+      "/tmp/moonlimit-latest-toolchain/bin/moon",
       "info"
     ],
     "exit_code": 0,
     "stdout": "",
-    "stderr": "Finished. moon: no work to do\n"
+    "stderr": "Finished. moon: ran 1 task, now up to date\n"
   },
   {
     "command": [
-      "/Users/hanzhen09/.moon/bin/moon",
+      "/tmp/moonlimit-latest-toolchain/bin/moon",
       "fmt"
     ],
     "exit_code": 0,
     "stdout": "",
-    "stderr": "Finished. moon: no work to do\n"
+    "stderr": "Finished. moon: ran 13 tasks, now up to date\n"
   },
   {
     "command": [
-      "/Users/hanzhen09/.moon/bin/moon",
+      "/tmp/moonlimit-latest-toolchain/bin/moon",
       "check",
       "--deny-warn"
     ],
@@ -29,18 +29,18 @@
   },
   {
     "command": [
-      "/Users/hanzhen09/.moon/bin/moon",
+      "/tmp/moonlimit-latest-toolchain/bin/moon",
       "build",
       "--target",
       "js"
     ],
     "exit_code": 0,
     "stdout": "Artifacts:\n  001-Elsa/moonlimit/cmd/main  js  /Users/hanzhen09/Desktop/moonbit11\u67083/_build/js/debug/build/cmd/main/main.js\n",
-    "stderr": "Finished. moon: no work to do\n"
+    "stderr": "Finished. moon: ran 9 tasks, now up to date\n"
   },
   {
     "command": [
-      "/Users/hanzhen09/.moon/bin/moon",
+      "/tmp/moonlimit-latest-toolchain/bin/moon",
       "build",
       "--target",
       "wasm"
@@ -51,24 +51,24 @@
   },
   {
     "command": [
-      "/Users/hanzhen09/.moon/bin/moon",
+      "/tmp/moonlimit-latest-toolchain/bin/moon",
       "test",
       "--target",
       "js"
     ],
     "exit_code": 0,
-    "stdout": "Total tests: 26, passed: 26, failed: 0.\n",
+    "stdout": "Total tests: 297, passed: 297, failed: 0.\n",
     "stderr": ""
   },
   {
     "command": [
-      "/Users/hanzhen09/.moon/bin/moon",
+      "/tmp/moonlimit-latest-toolchain/bin/moon",
       "test",
       "--target",
       "wasm"
     ],
     "exit_code": 0,
-    "stdout": "Total tests: 26, passed: 26, failed: 0.\n",
+    "stdout": "Total tests: 297, passed: 297, failed: 0.\n",
     "stderr": ""
   },
   {

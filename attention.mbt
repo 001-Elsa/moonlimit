@@ -32,12 +32,12 @@ fn absd(x : Double) -> Double {
 ///|
 fn radical_inverse(index : Int32, base : Int32) -> Double {
   let mut x = index
-  let mut factor = 1.0 / Double::from_int(base)
+  let mut factor = 1.0 / base.to_double()
   let mut out = 0.0
   while x > 0 {
-    out = out + factor * Double::from_int(x % base)
+    out = out + factor * (x % base).to_double()
     x = x / base
-    factor = factor / Double::from_int(base)
+    factor = factor / base.to_double()
   }
   out
 }
@@ -217,7 +217,7 @@ fn attention_integrate(
       }
     }
   }
-  let scale = 1.0 / Double::from_int(points)
+  let scale = 1.0 / points.to_double()
   for u = 0; u < m; u = u + 1 {
     for v = u; v < m; v = v + 1 {
       let ix = u * m + v
