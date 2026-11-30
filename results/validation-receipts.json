@@ -1,0 +1,169 @@
+[
+  {
+    "command": [
+      "/Users/hanzhen09/.moon/bin/moon",
+      "info"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "Finished. moon: ran 8 tasks, now up to date\n"
+  },
+  {
+    "command": [
+      "/Users/hanzhen09/.moon/bin/moon",
+      "fmt"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "Finished. moon: ran 11 tasks, now up to date\n"
+  },
+  {
+    "command": [
+      "/Users/hanzhen09/.moon/bin/moon",
+      "check",
+      "--deny-warn"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "Finished. moon: ran 9 tasks, now up to date\n"
+  },
+  {
+    "command": [
+      "/Users/hanzhen09/.moon/bin/moon",
+      "test",
+      "--target",
+      "js"
+    ],
+    "exit_code": 0,
+    "stdout": "Total tests: 25, passed: 25, failed: 0.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/Users/hanzhen09/.moon/bin/moon",
+      "test",
+      "--target",
+      "wasm"
+    ],
+    "exit_code": 0,
+    "stdout": "Total tests: 25, passed: 25, failed: 0.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "node",
+      "validation/applicability-check.js"
+    ],
+    "exit_code": 0,
+    "stdout": "saved to results/applicability-check.json",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "node",
+      "validation/finite-head-check.js"
+    ],
+    "exit_code": 0,
+    "stdout": "saved to results/finite-head-check.json",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "node",
+      "validation/masked-head2-check.js"
+    ],
+    "exit_code": 0,
+    "stdout": "saved to results/masked-head2-check.json",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "node",
+      "validation/residual-gradient-check.js"
+    ],
+    "exit_code": 0,
+    "stdout": "saved to results/residual-gradient-check.json",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "node",
+      "validation/upstream-gradient-check.js"
+    ],
+    "exit_code": 0,
+    "stdout": "saved to results/upstream-gradient-check.json",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./run.sh",
+      "/Users/hanzhen09/Desktop/moonbit11\u67083/examples/certified-binary.json"
+    ],
+    "exit_code": 0,
+    "stdout": "saved to results/certified-binary-result.json",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./run.sh",
+      "/Users/hanzhen09/Desktop/moonbit11\u67083/examples/certified-critical-slice.json"
+    ],
+    "exit_code": 0,
+    "stdout": "saved to results/certified-critical-slice-result.json",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./run.sh",
+      "/Users/hanzhen09/Desktop/moonbit11\u67083/examples/certified-mixed.json"
+    ],
+    "exit_code": 0,
+    "stdout": "saved to results/certified-mixed-result.json",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./run.sh",
+      "/Users/hanzhen09/Desktop/moonbit11\u67083/examples/certified-multiclass-small-readout.json"
+    ],
+    "exit_code": 0,
+    "stdout": "saved to results/certified-multiclass-small-readout-result.json",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./run.sh",
+      "/Users/hanzhen09/Desktop/moonbit11\u67083/examples/certified-multiclass.json"
+    ],
+    "exit_code": 0,
+    "stdout": "saved to results/certified-multiclass-result.json",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./run.sh",
+      "examples/dynamics-curve.json"
+    ],
+    "exit_code": 0,
+    "stdout": "saved to results/dynamics-curve-result.json",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/Users/hanzhen09/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "validation/final-check.py"
+    ],
+    "exit_code": 0,
+    "stdout": "saved to results/final-check.json",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/Users/hanzhen09/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "validation/full-mixed-check.py"
+    ],
+    "exit_code": 0,
+    "stdout": "saved to results/full-mixed-check.json",
+    "stderr": ""
+  }
+]

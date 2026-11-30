@@ -1,0 +1,21 @@
+{
+  "initialization": {"family": "gaussian", "independent": true, "scaling": "fan_in"},
+  "limit": {"channel_width": "infinite", "attention_heads": "infinite", "head_dimension": 1},
+  "samples": [
+    [[1.0, 0.2], [0.3, 1.1]],
+    [[0.8, -0.1], [-0.2, 0.9]],
+    [[-0.3, 0.7], [0.5, 0.4]]
+  ],
+  "train_count": 2,
+  "labels": [1.0, -0.5],
+  "times": [0.0, 0.5, 2.0, 8.0],
+  "layers": [
+    {"kind": "conv1d", "radius": 0, "wvar": 1.2, "bvar": 0.1},
+    {"kind": "relu"},
+    {"kind": "residual", "radius": 0, "wvar1": 0.7, "bvar1": 0.05, "wvar2": 0.7, "alpha": 0.5},
+    {"kind": "attention", "qvar": 0.5, "kvar": 0.5, "vvar": 0.8, "ovar": 1.0}
+  ],
+  "readout": {"wvar": 1.0, "bvar": 0.0},
+  "integration": {"tolerance": 0.06, "max_points": 512},
+  "critical": {"low": 0.3, "high": 1.8, "steps": 6, "epsilon": 0.1}
+}

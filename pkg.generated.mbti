@@ -1,0 +1,171 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "001-Elsa/moonlimit"
+
+// Values
+pub fn attention(KernelState, Double, Double, Double, Double, Int32) -> AttentionResult
+
+pub fn attention_with_outvar(KernelState, Double, Double, Double, Double, Double, Int32) -> AttentionResult
+
+pub fn compile_final_json(String) -> String
+
+pub fn conv1d(KernelState, Int32, Double, Double) -> KernelState
+
+pub fn cross_entropy_flow(KernelState, Int32, Array[Double], Array[Double], Double) -> CrossEntropyResult
+
+pub fn eigen_decomposition_residual(Array[Double], Int32) -> Double
+
+pub fn gradient_flow(KernelState, Int32, Array[Double], Array[Double]) -> FlowResult
+
+pub fn input_kernel(Array[Array[Array[Double]]]) -> KernelState
+
+pub fn masked_attention(KernelState, AttentionSpec, Double, Int32) -> AttentionResult
+
+pub fn max_asymmetry(Array[Double], Int32) -> Double
+
+pub fn mean_pool(KernelState) -> KernelState
+
+pub fn min_eigenvalue(Array[Double], Int32) -> Double
+
+pub fn readout(KernelState, Double, Double) -> KernelState
+
+pub fn relu(KernelState) -> KernelState
+
+pub fn residual(KernelState, Int32, Double, Double, Double, Double) -> KernelState
+
+pub fn run_features(KernelState, Array[FeatureStep], Double, Double, Int32) -> FeatureRun
+
+pub fn run_json(String) -> String
+
+pub fn scan_critical(KernelState, Array[FeatureStep], Double, Double, Int32, Double, Double, Int32) -> CriticalReport
+
+pub fn scan_critical_surface(Array[FeatureStep], Double, Double, Double, Double, Int32, Int32, Double) -> CriticalSurface
+
+pub fn squared_flow_ode_delta(KernelState, Int32, Array[Double], FlowResult) -> Double
+
+// Errors
+
+// Types and methods
+pub struct AttentionResult {
+  state : KernelState
+  error_estimate : Double
+  points : Int32
+  converged : Bool
+}
+
+pub struct AttentionSpec {
+  qvar : Double
+  kvar : Double
+  vvar : Double
+  ovar : Double
+  qbias : Double
+  kbias : Double
+  vbias : Double
+  obias : Double
+  head_dim : Int32
+  mask : Array[Array[Bool]]
+}
+
+pub struct CriticalInterval {
+  left : Double
+  right : Double
+  reason : String
+}
+
+pub struct CriticalPoint {
+  scale : Double
+  spectral_radius : Double
+  fixed_residual : Double
+  integration_delta : Double
+  jacobian_step_delta : Double
+  fixed_point_found : Bool
+  status : String
+}
+
+pub struct CriticalReport {
+  points : Array[CriticalPoint]
+  intervals : Array[CriticalInterval]
+  homogeneous : HomogeneousCritical
+  scan_resolution : Double
+  criterion : String
+}
+
+pub struct CriticalSurface {
+  cells : Array[CriticalSurfaceCell]
+  criterion : String
+  scope : String
+}
+
+pub struct CriticalSurfaceCell {
+  feature_low : Double
+  feature_high : Double
+  attention_low : Double
+  attention_high : Double
+  gain_low : Double
+  gain_high : Double
+  status : String
+}
+
+pub struct CrossEntropyResult {
+  flow : FlowResult
+  ode_step_delta : Double
+  quadrature_delta : Double
+  ode_steps : Int32
+  quadrature_points : Int32
+  converged_heuristically : Bool
+}
+
+pub struct FeatureRun {
+  state : KernelState
+  max_integration_delta : Double
+  integration_converged : Bool
+  trace : Array[KernelState]
+}
+
+pub struct FeatureStep {
+  layer : Layer
+  repeat : Int32
+}
+
+pub struct FlowPoint {
+  time : Double
+  train_mean : Array[Double]
+  train_variance : Array[Double]
+  train_loss : Array[Double]
+  test_mean : Array[Double]
+  test_variance : Array[Double]
+}
+
+pub struct FlowResult {
+  points : Array[FlowPoint]
+  eigenvalues : Array[Double]
+  min_raw_variance : Double
+}
+
+pub struct HomogeneousCritical {
+  lower_gain : Double
+  upper_gain : Double
+  bracket : CriticalInterval?
+  status : String
+}
+
+pub struct KernelState {
+  n : Int32
+  t : Int32
+  cov : Array[Double]
+  ntk : Array[Double]
+}
+pub fn KernelState::new(Int32, Int32) -> Self
+
+pub enum Layer {
+  Conv1D(Int32, Double, Double)
+  Linear(Double, Double)
+  Relu
+  MeanPool
+  Residual(Int32, Double, Double, Double, Double)
+  Attention(Double, Double, Double, Double)
+  MaskedAttention(AttentionSpec)
+}
+
+// Type aliases
+
+// Traits

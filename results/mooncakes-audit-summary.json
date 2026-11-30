@@ -1,0 +1,2024 @@
+{
+  "index_modules": 4150,
+  "active_modules": 4028,
+  "fetched": 3749,
+  "readme_available": 3612,
+  "package_inventory_available": 3749,
+  "readme_and_inventory_available": 3612,
+  "failures": [
+    {
+      "module": "001-Elsa/moonweavefed",
+      "version": "0.1.0",
+      "public_packages": [],
+      "public_functions": [],
+      "readme": "",
+      "sha256": "76333476874058e65513d8a5ec6e3f5b2f94ad76d0e40ba85404f9107f5be2b7",
+      "direct_terms": [],
+      "nearby": false,
+      "error": "no public README or package inventory parsed"
+    },
+    {
+      "module": "0Ayachi0/math",
+      "version": "0.1.0",
+      "public_packages": [],
+      "public_functions": [],
+      "readme": "",
+      "sha256": "fc2e7a695fb8a1a080150fa68b6fe9fd6a67d9c76dcb385bf5bab814ff26355c",
+      "direct_terms": [],
+      "nearby": false,
+      "error": "no public README or package inventory parsed"
+    },
+    {
+      "module": "202306123/lib_mbt",
+      "version": "0.1.0",
+      "public_packages": [],
+      "public_functions": [],
+      "readme": "",
+      "sha256": "ccecc7be69dfcdfdf044e0e050239ba6ddcbec84f2a937411b7f79265c81d01b",
+      "direct_terms": [],
+      "nearby": false,
+      "error": "no public README or package inventory parsed"
+    },
+    {
+      "module": "2459822546/fwshz",
+      "version": "0.1.0",
+      "public_packages": [],
+      "public_functions": [],
+      "readme": "",
+      "sha256": "1efe120fc9d8ae61b8aacbcf0861a2ee54dbae4e9b0ed6a036215f1f99f2496f",
+      "direct_terms": [],
+      "nearby": false,
+      "error": "no public README or package inventory parsed"
+    },
+    {
+      "module": "A-23187/encoding",
+      "version": "0.1.0",
+      "public_packages": [],
+      "public_functions": [],
+      "readme": "",
+      "sha256": "7f059891cc21b59328be7b4ff8cd4a2459bb373edeb025c0061549f0707f3fce",
+      "direct_terms": [],
+      "nearby": false,
+      "error": "no public README or package inventory parsed"
+    },
+    {
+      "module": "baobolong/hello",
+      "version": "0.1.0",
+      "public_packages": [],
+      "public_functions": [],
+      "readme": "",
+      "sha256": "eb1b94f60cab2bfdcc3aa1f0b1ec535a7a23cf7f7764924b07e95f9d113c6fd7",
+      "direct_terms": [],
+      "nearby": false,
+      "error": "no public README or package inventory parsed"
+    },
+    {
+      "module": "BigOrangeQWQ/ImmuntableMultiSet",
+      "version": "0.1.0",
+      "public_packages": [],
+      "public_functions": [],
+      "readme": "",
+      "sha256": "3219afa1591396e50c2282dbc28c8733784b14ba06b2d2088ec02141ebc516e9",
+      "direct_terms": [],
+      "nearby": false,
+      "error": "no public README or package inventory parsed"
+    },
+    {
+      "module": "BigOrangeQWQ/immunt_multiset",
+      "version": "0.1.2",
+      "public_packages": [],
+      "public_functions": [],
+      "readme": "",
+      "sha256": "6a9b5f09b471dfd8cd58d093f77869ec1f159c1527559fbef57cfd4a19121a94",
+      "direct_terms": [],
+      "nearby": false,
+      "error": "no public README or package inventory parsed"
+    },
+    {
+      "module": "BigOrangeQWQ/wit-wasi-clocks",
+      "version": "0.2.6",
+      "public_packages": [],
+      "public_functions": [],
+      "readme": "",
+      "sha256": "4597e5193f80f4f140a9c418886f5c9ed2c76de0a8e824a665d52a34a0865635",
+      "direct_terms": [],
+      "nearby": false,
+      "error": "no public README or package inventory parsed"
+    },
+    {
+      "module": "BigOrangeQWQ/wit-wasi-io",
+      "version": "0.2.6",
+      "public_packages": [],
+      "public_functions": [],
+      "readme": "",
+      "sha256": "90882c03b3ae7d813907ac35dbdf532a9df175447758dfcb2da7de26fb979ecb",
+      "direct_terms": [],
+      "nearby": false,
+      "error": "no public README or package inventory parsed"
+    },
+    {
+      "module": "BigThree33/find_min",
+      "version": "0.1.0",
+      "public_packages": [],
+      "public_functions": [],
+      "readme": "",
+      "sha256": "a8c41f332a249473530900ab7b70a0da231dbf3032b2a92ad133f30821675850",
+      "direct_terms": [],
+      "nearby": false,
+      "error": "no public README or package inventory parsed"
+    },
+    {
+      "module": "bob/aegis",
+      "version": "0.1.0",
+      "public_packages": [],
+      "public_functions": [],
+      "readme": "",
+      "sha256": "b7d714141a14c217ce387f896a421e502de9db27d7596b523c2f9e82031a2aba",
+      "direct_terms": [],
+      "nearby": false,
+      "error": "no public README or package inventory parsed"
+    },
+    {
+      "module": "buggg-hfc/hello",
+      "version": "0.1.1",
+      "public_packages": [],
+      "public_functions": [],
+      "readme": "",
+      "sha256": "b1661cca6be98ae47b2a36fa17bce53ed252ecb10bc33a92b8548b1bb47d0a86",
+      "direct_terms": [],
+      "nearby": false,
+      "error": "no public README or package inventory parsed"
+    },
+    {
+      "module": "bzy-debug/cowsay",
+      "version": "0.1.0",
+      "public_packages": [],
+      "public_functions": [],
+      "readme": "",
+      "sha256": "9620868c809f36265eec7cf14365491e4d297aa6fe00d18fba129195ca742370",
+      "direct_terms": [],
+      "nearby": false,
+      "error": "no public README or package inventory parsed"
+    },
+    {
+      "module": "bzy-debug/cowsay_lib",
+      "version": "0.1.0",
+      "public_packages": [],
+      "public_functions": [],
+      "readme": "",
+      "sha256": "c84f0081a4b4578f3d3034bb8d90e7eaae855d3cb8070049930f8068bb28e59a",
+      "direct_terms": [],
+      "nearby": false,
+      "error": "no public README or package inventory parsed"
+    },
+    {
+      "module": "bzy-debug/hello",
+      "version": "0.1.20240510+81e045f4e",
+      "public_packages": [],
+      "public_functions": [],
+      "readme": "",
+      "sha256": "7911460b3468d7905952220975c9326f1f375c250f1c63a337442de8cfd8769c",
+      "direct_terms": [],
+      "nearby": false,
+      "error": "no public README or package inventory parsed"
+    },
+    {
+      "module": "CAIMEOX/feat-moon",
+      "version": "0.2.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "CAIMEOX/graph-algebra",
+      "version": "0.1.5",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "CAIMEOX/lazy",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "CAIMEOX/list",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "CAIMEOX/quickcheck",
+      "version": "0.6.9",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "CAIMEOX/rss_reader",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "CAIMEOX/state",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "CAIMEOX/t",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "chensuiyi/t1",
+      "version": "0.0.2",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "chhnb/algorithm",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "chronostesis/check_prime",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "CMoonBack/Binary-Exponentiation",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "CMoonBack/computational-geometry",
+      "version": "0.2.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "CMoonBack/string-Algorithm",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "cyhforlight/moonbit-hello-card",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "DawnMagnet/sparse-table",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "dijdzv/moon-release",
+      "version": "0.4.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "djisnj/djisnj",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "dongyvxuan/dongyx",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "eczn/eczn-utils",
+      "version": "0.2.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "enjoecn/easy",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "enjoecn/gb",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Erolaffy/easy-io",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Erolaffy/easyio",
+      "version": "0.2.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Eunoiay/Eunoiay",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "fantix/mmhttp",
+      "version": "0.3.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "fantix/muts",
+      "version": "0.5.4",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "five-nuts/coreutils",
+      "version": "0.1.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "FreeFoots/mooncake_hello",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "GMH233/moonpassword",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "gmlewis/json",
+      "version": "0.15.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "gmlewis/jsonutil",
+      "version": "0.24.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "gmlewis/modus",
+      "version": "0.16.5",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "golemcloud/golem_sdk_tools",
+      "version": "0.6.4",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "GPT-7-Bel/moongraphcache",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "GreyIcesea/isprime",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Guest0x0/dregex",
+      "version": "0.2.5",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Guest0x0/HAMT",
+      "version": "0.2.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "hachi/hello",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "hachi/sort",
+      "version": "0.1.12",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "hackwaly/common",
+      "version": "0.1.24",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "hackwaly/lexbuf",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "hackwaly/moonyacc",
+      "version": "0.3.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "hackwaly/wordcount",
+      "version": "0.2.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "hanbings/fluorescence",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "hanstechnow/ctf_tools",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "HeChTo/rope",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "houjie/rag-mbt",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Howardzhangdqs/md5",
+      "version": "0.9.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "httt-star/moonshrink",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "hzqdf/aoko",
+      "version": "0.0.20250321",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "hzqdf/sum-calc",
+      "version": "0.0.20250321",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "illusory0x0/🐫",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "illusory0x0/jcore",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "illusory0x0/moonbit-wasm-nodejs-ts-template",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "illusory0x0/moonbit-wasm-vite-ts-template",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "illusory0x0/printer",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "illusory0x0/qpainter",
+      "version": "0.3.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "jankin_li/Learn_Test1",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "jankin_li/new_lib",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "jaredzhou/libs",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "jinser/json",
+      "version": "0.0.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "JPLovever/fkshz",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Jtian-t/Deque",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "jumpping/baby",
+      "version": "0.2.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "justjavac/global_hotkey",
+      "version": "0.1.6",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Kaida-Amethyst/moonbit-math",
+      "version": "0.1.14",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Kai-Junhan/moonbit-easing",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "KCN-judu/calculus-numerical",
+      "version": "0.3.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "KCN-judu/linear-algebra",
+      "version": "0.3.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "KCN-judu/luna-complex",
+      "version": "0.3.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "KCN-judu/luna-utils",
+      "version": "0.3.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "kesmeey/IndexMap",
+      "version": "0.1.9",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "kesmeey/tools",
+      "version": "0.1.9",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "kesmeey/unicodeUtil",
+      "version": "0.2.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Kilig/MATH",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "kinoamyfx/moon-axe-tools",
+      "version": "0.0.1-SNAPSHOT",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Lalenture/hello",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Lampese/moondata",
+      "version": "0.2.8",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Lampese/moondata2",
+      "version": "0.0.2",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "li/hello",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "LI7282/base16",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "lijunchen/hello",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "lijunchen/hello16",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "lijunchen/hello18",
+      "version": "0.1.35",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "lijunchen/hello19",
+      "version": "0.1.2",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "lijunchen/hello2",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "lijunchen/hello23",
+      "version": "0.1.2",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "lijunchen/hello24",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "lijunchen/mooncake",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "lijunchen/test_postadd",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "lijunchen/unstable_io",
+      "version": "0.1.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "littleotherut/digit-insert",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "liuly0322/lru_cache",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Ljw030710/find_max",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "locing112/hello",
+      "version": "0.1.6",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "loneoutpost/core-extra",
+      "version": "0.0.6",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "lucifer1004/mooncake",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "luolingkan/find_min_num",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "lyf597/hello",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Milky2018/minigpt",
+      "version": "0.1.2",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Milky2018/parasoes",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "MINGtoMING/datetime",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "misika727/sqrt",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/atlas",
+      "version": "0.7.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/crater",
+      "version": "0.19.2",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/js_io",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/json",
+      "version": "0.4.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/js_regexp",
+      "version": "0.0.4",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/kagura",
+      "version": "0.7.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/kagura_asset_loader",
+      "version": "0.7.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/kagura_audio",
+      "version": "0.7.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/kagura_core",
+      "version": "0.7.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/kagura_engine",
+      "version": "0.7.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/kagura_game",
+      "version": "0.7.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/kagura_platform",
+      "version": "0.7.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/kagura_platform_web",
+      "version": "0.7.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/kagura_ui",
+      "version": "0.7.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/libjit",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/moon_component",
+      "version": "0.5.5",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/native_runtime_hooks",
+      "version": "0.7.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/nn",
+      "version": "0.1.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/pathfind",
+      "version": "0.7.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/protocol",
+      "version": "0.0.5",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/renderer2d",
+      "version": "0.7.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/starlint",
+      "version": "0.10.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/text",
+      "version": "0.7.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/web_runtime_hooks",
+      "version": "0.7.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mizchi/widget2d",
+      "version": "0.7.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "moonbit-community/moongrep-skill",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "moonbit-courses/minimoonbit-courses",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "moonbit-js-ffi/js",
+      "version": "0.2.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "moonbitlang/arduino",
+      "version": "0.0.8",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "moonbitlang/dummy_abort",
+      "version": "0.2.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "moonbitlang/lex-runtime",
+      "version": "0.1.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "moonbitlang/mbt-lexer",
+      "version": "0.0.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "moonbitlang/mbt_lexer",
+      "version": "0.1.13",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "moonbitlang/openseek_tools",
+      "version": "0.4.2",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "moonbitlang/std",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "mooxCLI/cmd",
+      "version": "0.1.4",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "myfreess/myers-diff",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "my-xn/hello",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "nanlingyin/mbt_LIB",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "naoto24kawa/moonqr",
+      "version": "0.2.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Near-Jungnune/Near-Jungnune",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "NerdyLee/newcake_ls",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Nyuudoukumo/uuidv4",
+      "version": "0.2.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "oboard/mooncrypto",
+      "version": "0.1.8",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "oboard/numoon",
+      "version": "0.4.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "OJII3/ros2-mbt",
+      "version": "0.15.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "orangenin/hello",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "pai2shub/alg",
+      "version": "0.1.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "PegasusPlusUS/hello",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Penguinsltp/examine",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "peter-jerry-ye/advent_of_code",
+      "version": "0.3.1-fix",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "peter-jerry-ye/assertion",
+      "version": "0.2.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "peter-jerry-ye/canvas",
+      "version": "0.7.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "peter-jerry-ye/json",
+      "version": "0.4.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "peter-jerry-ye/memory",
+      "version": "0.8.4",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "peter-jerry-ye/parser-combinator",
+      "version": "0.9.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "peter-jerry-ye/spin-imports",
+      "version": "0.1.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "PingGuoMiaoMiao/hello",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "QZL-max/QZL-max",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "rabbyte/suffix-array",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Refined_heart/Sort",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "remain11/i18n",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Ronlands/moonbit_zstd",
+      "version": "0.1.2",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Seedking/SemVer",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "SeisanSoda/hello",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "sennenki/abort_hook",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "sennenki/reisen",
+      "version": "0.3.2",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "ShellWen/dotenv-mbt",
+      "version": "0.9.9",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "ShellWen/lru_cache",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "shiheat/find_max",
+      "version": "0.3.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "shop1111/netwhere",
+      "version": "0.4.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Sidney-sunny/moonspoof",
+      "version": "0.3.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "sjzbxhsj/Calculator",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "smallbearrr/NetworkX",
+      "version": "0.1.4",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "sohaha/zls",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "SongYZZZ/moon-liberty",
+      "version": "0.5.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "structuraBlock/MoonStats",
+      "version": "0.3.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "suiyunonghen/datetime",
+      "version": "0.1.6",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "suiyunonghen/linklist",
+      "version": "0.1.7",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "suiyunonghen/wasmMemManager",
+      "version": "0.1.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "summer-boythink/moonorm",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "SyoujyoujiNaiki/chungshan",
+      "version": "0.2.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "TheWaWaR/lunar",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Tianci-King/hello",
+      "version": "0.2.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Tianci-King/median",
+      "version": "0.3.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "TianZaiShuiZhong/hello",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tiye/caterfoil",
+      "version": "0.0.2",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tiye/monastry",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tmkx/hello",
+      "version": "0.0.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tonyfettes/atomics",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tonyfettes/dl",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tonyfettes/iter",
+      "version": "0.1.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tonyfettes/js",
+      "version": "0.2.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tonyfettes/malloc",
+      "version": "0.1.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tonyfettes/memory",
+      "version": "0.2.5",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tonyfettes/narray",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tonyfettes/ops",
+      "version": "0.0.2",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tonyfettes/ssl",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tonyfettes/submodule-test",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tonyfettes/torch",
+      "version": "0.2.8",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tonyfettes/tree-sitter",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tonyfettes/wasm",
+      "version": "0.1.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tonyfettes/webgpu",
+      "version": "0.1.7",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "trail-it/moondta",
+      "version": "0.5.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "trkbt10/isobmff",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "tuya-me/aegisrun",
+      "version": "0.9.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "vectie/moongate",
+      "version": "0.1.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "vicTop-cw/actus",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "vicTop-cw/nodea",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "vicTop-cw/sigma-lang",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "wangjiale6036-dotcom/moonshacl",
+      "version": "0.4.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "wangjuwudi/line_sort",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "wangziling/hello",
+      "version": "0.0.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "WenqiChen3019/sqrt",
+      "version": "0.1.4",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "wjy030522/compare",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "wjy030522/hello",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "wstreet/moontest",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "wwj1203/string2int",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "wzzc-dev/teager",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "wzzc-dev/webview-ffi",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "wzzc-dev/webview-mbt-demo",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "xavier865/hello",
+      "version": "0.2.2",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "xing0818/xing0818",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "xlyyyyyy112/moon-nbd",
+      "version": "0.1.2",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "xunyoyo/linalg",
+      "version": "0.2.7",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "xunyoyo/NyaCSV",
+      "version": "0.3.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "xunyoyo/NyaSearch",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "xunyoyo/permutation",
+      "version": "0.1.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "xunyoyo/Permutation",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "yamajik/dapr",
+      "version": "0.1.11",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "yamajik/wasi",
+      "version": "0.1.25",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "yamajik/wasi-bindings",
+      "version": "0.2.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "yangqing/hello",
+      "version": "0.2.2",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "yanyeting/minmax",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "YHSZ-ONEC/yhsz",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "yj-qin/moonlox",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Yoorkin/format",
+      "version": "0.1.5",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Yoorkin/fuzzy_search",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Yoorkin/hashtbl",
+      "version": "0.1.2",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Yoorkin/hello",
+      "version": "0.1.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Yoorkin/stack",
+      "version": "0.1.4",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "young9682/nl2sql",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Young-Flash/test_ignore",
+      "version": "0.2.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Young-Flash/test_publish",
+      "version": "0.2.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Young-Flash/try_publish",
+      "version": "0.1.6",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "yueTc/Binary-Indexed-Tree",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "YumeCross/schema",
+      "version": "0.4.3",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Yu-zh/either",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Yu-zh/fast",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Yu-zh/iterator",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Yu-zh/sslist",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "Yu-zh/termbit",
+      "version": "0.1.1",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "yxsql74/hello",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "yyjeqhc/base32",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "z2823253773-p/moonsav",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "zdu881/DataProc",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "zen314/shadow",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "zhangshun-123/factorial",
+      "version": "0.1.0",
+      "error": "both public resource endpoints unavailable"
+    },
+    {
+      "module": "zhuguiyuan/eda-router",
+      "version": "0.1.3",
+      "error": "both public resource endpoints unavailable"
+    }
+  ],
+  "direct_candidates": [],
+  "nearby_candidates": [
+    "0717lee/pixelforge",
+    "0Ayachi0/elk",
+    "100kkk/moon-schedule",
+    "1726914517-spec/moonproxy",
+    "1zhouhaoran1/android_sparse",
+    "1zhouhaoran1/moonmel",
+    "2200732518gjy/moonsynthesis",
+    "2200732518gjy/moonwell",
+    "2227057182/moonbit-lowprec",
+    "2515050242/fiducial_marker",
+    "2515050242/wayfarer",
+    "2515050243qyf/moonbit-geofield",
+    "3smallpig/mooncutstock",
+    "404-32/griddiagnose",
+    "Across2005/yimai_prophecy_moonbit",
+    "aicongli-829/moondump",
+    "AlexenderSokolov/moonsplit",
+    "amor2025/moonNum",
+    "Ankaluoer/moon-tensor",
+    "asdshuaishuai/moonviz",
+    "Asterless/MoonCoc",
+    "aurasuisui/rvv",
+    "BeiLaDuo/cidr-audit",
+    "BeiLaDuo/moonnginx-access-audit",
+    "BenPaoBaMingWangXing/dispokit",
+    "BigOrangeQWQ/wasi-sockets",
+    "BigSaltyMan/moonjson-toolkit",
+    "bikallem/webapi",
+    "binhongcha/moonsuccinct",
+    "bobzhang/bap",
+    "bobzhang/beautiful_mermaid",
+    "bobzhang/dateutil",
+    "bobzhang/differential",
+    "bobzhang/hol",
+    "bobzhang/hol_light",
+    "bobzhang/kimicc",
+    "bobzhang/loop_invariants_persistent",
+    "bobzhang/loop_invariants_techniques",
+    "bobzhang/p5",
+    "bobzhang/pygments",
+    "bobzhang/rich",
+    "bobzhang/sqlglot",
+    "bobzhang/taskflow",
+    "brickfrog/pippa",
+    "brickfrog/tempo",
+    "btlqql/moon_deadline",
+    "btlqql/moon_protocoldiff",
+    "btlqql/moon_tracelens",
+    "buguoshixc/mooncalc",
+    "caassien/moonbit-synthetic-vision",
+    "CAIMEOX/diet",
+    "CAIMEOX/moon_floating",
+    "CAIMEOX/svg",
+    "CAIMEOX/symbit",
+    "cauchyQ/moonbit-roaring",
+    "cauchyQ/moonbit-slotplan",
+    "cc06b/mooncry",
+    "CGaaaaaa/MoonProgress",
+    "ChaonanShen/moonbit-mqtt-broker",
+    "chen-657/moon-change-window-auditor",
+    "chenglong-coding/segy",
+    "chensuiyi/dcipc",
+    "chensuiyi/subproc",
+    "chgttyyr/moonbit-vcfkit",
+    "chgttyyr/MoonSpectrum",
+    "chgttyyr/moon_zmq",
+    "chnlkw/moonxi-net",
+    "chnlkw/moonxi-net-gpu",
+    "choplin/noctui",
+    "ciqingweiyang/mooncal",
+    "cjkzD/rrule_lab",
+    "clbbbb/bayes-shift",
+    "clhhhhhh/moonbit-seqkit",
+    "clhhhhhh/moon-grib",
+    "cli/core",
+    "cli/expand",
+    "cli/free",
+    "cli/hostname",
+    "cli/id",
+    "cli/tail",
+    "cli/uname",
+    "cli/unexpand",
+    "cn-cheems/bids_metadata_trace",
+    "cn-xjr/mooncellmerge",
+    "co63oc/moonbit_promptkit",
+    "conglinyizhi/dsh-console-backend",
+    "conglinyizhi/moonsni",
+    "cookies060809/moonbibguard",
+    "cstoooo/moonbit-aml",
+    "Cx330cnn/moonfuzzy",
+    "cxh04/moonbit_camera_models",
+    "cxh04/moon-cv-geometry",
+    "CYang-dep/mooncopula",
+    "daqing/moonkafka",
+    "DDD12345-D/moon-amqp",
+    "DDD12345-D/moon-nrrd",
+    "dijdzv/websys",
+    "dowdiness/btree",
+    "dowdiness/js_engine",
+    "Duckweed/moon-power-flow",
+    "eisem/mooninput",
+    "eisem/moonnetlink",
+    "emadurandal/sdl3",
+    "f4ah6o/direct_sdk",
+    "f4ah6o/duckdb",
+    "f4ah6o/gpui",
+    "f4ah6o/sse",
+    "f4ah6o/turtles",
+    "FidollarinLA/supervision_audit",
+    "finos/morphir-host",
+    "finos/morphir-sdk",
+    "FlyCloudC/autodiff",
+    "Freon793/moonopt",
+    "FrozenLemonTee/LunarUncertainty",
+    "FrozenLemonTee/LunarUnits",
+    "gckbbrant/moonbitTolerance",
+    "ggbond44439/xbrlens",
+    "gmlewis/cad",
+    "gmlewis/picogk",
+    "gmlewis/picogkffi",
+    "gmlewis/spin-moonbit-sdk",
+    "gmlewis/step",
+    "guo-dong-123/moon-hlog",
+    "hackwaly/easing",
+    "hackwaly/regex",
+    "Han-Wentao/mooniso8583",
+    "haol-05/moon-octagon",
+    "hcrrtte/moonbit-reef-connect",
+    "helios-house/valence",
+    "hgetty/gaitlab",
+    "hhxhhx78/moonbit-iec104",
+    "himeno/mopress",
+    "hiroyannnn/yuru-kit",
+    "hjuuhj/moonbit-rulesorigin",
+    "Hjyyutr/moon-minhash",
+    "HK-SHAO/dsp",
+    "HK-SHAO/sfengine",
+    "hmyhmyhmyss/generative_patterns",
+    "hnlyxiaobing/MBOpenClacky",
+    "hnriiuu/moonbit_forceplate",
+    "howtomakeaname/tokenizers-moonbit",
+    "hrwqe/cf_ocean",
+    "hsy-bit/moonbit-circuit-solver",
+    "huanguan-Q/lifeguard",
+    "huanguan-Q/textkernel",
+    "hwlxmm/dsp",
+    "hxiuzheng/moon_diffusion_lab",
+    "hxiuzheng/robust_stats",
+    "hyl-star/moonsic",
+    "hzfhzf89/moonbit-gltf-tools",
+    "i5ting/chokidar",
+    "i5ting/glob-watcher",
+    "i5ting/gulp",
+    "ihb2032/MoonFrame",
+    "illusory0x0/posix",
+    "IvanAXu/BioSeqs",
+    "IvanAXu/BlackBoxOptimization",
+    "IvanAXu/moonvsr",
+    "jaredzhou/moonpg",
+    "jdjjttr/montecarlo",
+    "jhshuai/moonplanwatch",
+    "JIA2JIA2/lsdb",
+    "JIA2JIA2/moonbitgeodb",
+    "JIA2JIA2/moonbitRealTimeDB",
+    "jjyiiuy/moonbit-orbit",
+    "jqlssg/moonmultigrid",
+    "justinwongcn/moon-ical",
+    "justjavac/camera",
+    "justjavac/cdp",
+    "Juwan-Hwang/moonboost",
+    "Juwan-Hwang/moon-certified",
+    "Kaida-Amethyst/math",
+    "Kaida-Amethyst/sdl3",
+    "Kai-Junhan/moon-ray",
+    "kath61105/moon_schema_plan",
+    "kesmeey/immut_IntervalTree",
+    "kesmeey/IntervalTree",
+    "klaseca/sdl",
+    "klaseca/sdl-sys",
+    "kupas/pm3",
+    "kupas/podcomp",
+    "kupas/serbox",
+    "ky678/renky",
+    "Lampese/lomo",
+    "Lampese/mathplotlib",
+    "laplaceliu/tycho_2d",
+    "laplaceliu/tycho_geometry",
+    "laplaceliu/tycho_math",
+    "laplaceliu/tycho_nurbs",
+    "laplaceliu/tycho_vulkan",
+    "lcyllp/moonbit-nlse-ssfm",
+    "length-super/moonlocklens",
+    "leppard/moonbit-log",
+    "lfbnntr/moonbit-fish-stock",
+    "lhw153766-ctrl/sparse-linalg",
+    "lijunjie860/moonbit-eta-predict",
+    "LING71671/moon-egui",
+    "LING71671/moon_strtree",
+    "liuly0322/tch_mbt",
+    "liuminyuan/moon-missingness",
+    "liushiman1222/AgriDroneSwarm",
+    "liuzhiyug/moonrllab",
+    "liying-han/moonbit-energybalance",
+    "liyun6666/moon-ipp",
+    "Ljh684/moonnet-lab",
+    "ljs448/moonbitJobShop",
+    "lkdrt/palette_forge",
+    "LL124-Arch/moonbit-reactor",
+    "llyiioo/moonbit-visual-caliper",
+    "LMK-ai-nb/rootcover",
+    "Lmy271828/moonim",
+    "logicore-code/moongrad",
+    "lqhy1234567/moonbit-vcd",
+    "lsh775/moonbit_metrology",
+    "Lucius646/MoonSearch",
+    "Luna-Flow/autodiff",
+    "Luna-Flow/calculus-numerical",
+    "Luna-Flow/floating",
+    "Luna-Flow/floating-tools",
+    "Luna-Flow/mare_mark",
+    "Luna-Flow/stella",
+    "LuoYunxin1/moonconformal",
+    "lwq443/moonbit-ocean-qc",
+    "lxran0813/epanet",
+    "Lxxbv/skillrate",
+    "lxyhgvb/moonbit-radioframe",
+    "lxz123411/moonrrule",
+    "lyjttio/moongrad",
+    "Lyl66655/moonbit-workflow-engine",
+    "Lyl66655/moon-survival",
+    "Lyllyl789/moon-kalman",
+    "lyyjavastudy/moonbit-counterpoint",
+    "Magic486/moonnetlink",
+    "Magic486/moonsquash",
+    "majikxu/laya",
+    "marianoguerra/mcp-client",
+    "matrix486/moonjail",
+    "matrixlt/ml_kernels",
+    "matrixlt/onnx",
+    "megemini/millow",
+    "Metalymph/relay",
+    "Mgk789a/moonbit-gerberkit",
+    "milkbobo/ffmpeg-moonbit",
+    "Milky2018/mdcourse",
+    "Milky2018/mgstudio",
+    "Milky2018/sokol",
+    "Milky2018/sysinfo",
+    "Milky2018/window",
+    "mizchi/crater-aomx",
+    "mizchi/css",
+    "mizchi/differencial_ecs",
+    "mizchi/differentiable_ecs",
+    "mizchi/duckdb",
+    "mizchi/font",
+    "mizchi/fswatch",
+    "mizchi/glfw",
+    "mizchi/js",
+    "mizchi/js_browser",
+    "mizchi/js_builtin",
+    "mizchi/js_node",
+    "mizchi/js_web",
+    "mizchi/mayo",
+    "mizchi/npm_typed",
+    "mizchi/playwright",
+    "mizchi/quint_connect",
+    "mizchi/rkyv",
+    "mizchi/signals",
+    "mizchi/simd",
+    "mizchi/terrain",
+    "mizchi/v8",
+    "mizchi/wasi",
+    "mizchi/wasmtime",
+    "mizchi/webnn",
+    "mizchi/x",
+    "mjfmjf879/moonbit_constraint",
+    "mldong/moon-hutool",
+    "mldong/moon-token",
+    "mohongquan0630/moonbit-plasma",
+    "mokomoking2501/MoonECAT",
+    "mokomoking2501/profinet_master",
+    "moonbit-community/editor",
+    "moonbit-community/elk",
+    "moonbit-community/imgui",
+    "moonbit-community/moonplot",
+    "moonbit-community/opentelemetry",
+    "moonbit-community/patdiff",
+    "moonbit-community/proton",
+    "moonbit-community/proton_cdp",
+    "moonbit-community/proton_power_monitor",
+    "moonbit-community/pty",
+    "moonbit-community/rabbita",
+    "moonbit-community/raylib",
+    "moonbit-community/rtc",
+    "moonbit-community/temporal.mbt",
+    "moonbit-community/three",
+    "moonbit-community/treesitter",
+    "moonbit-community/verified",
+    "moonbitlang/editor-server",
+    "moonbitlang/lex",
+    "moonbitlang/ulex",
+    "moonbitstack/moonasgi",
+    "moonbitstack/mooncat",
+    "moonbitstack/mooncrypt",
+    "moonbitstack/moonduckdb",
+    "moonbitstack/moonetcd",
+    "moonbitstack/moongql",
+    "moonbitstack/moonimage",
+    "moonbitstack/moonlog",
+    "moonbitstack/moonmath",
+    "moonbitstack/moonmcp",
+    "moonbitstack/moonmedia",
+    "moonbitstack/moonpostgres",
+    "moonbitstack/moonrpc",
+    "moonbitstack/moonstl",
+    "moonbitstack/moontask",
+    "moonbitstack/moontel",
+    "moonbitstack/moonucd",
+    "moonbitstack/moonuuid",
+    "moonbitstack/moonzero",
+    "moonrockz/cucumber-expressions",
+    "moonrockz/diagrams-raster",
+    "moonrockz/diagrams-svg",
+    "moonrockz/expect",
+    "moonrockz/extism",
+    "moonrockz/moon-lander-hosting",
+    "moonrockz/moonspec",
+    "moonrockz/notebooks",
+    "moonrockz/partiql",
+    "moonrockz/partiql-eval",
+    "moonrockz/partiql-value",
+    "moonrockz/regex",
+    "moonrockz/smithy-codec",
+    "moonrockz/smithy-validation",
+    "Mostan-303/moonbit-cog",
+    "Mr-Houjie/mbt-datapoint",
+    "Mr-Houjie/mbt-hj212",
+    "Mr-Shi123/moonjupyter",
+    "MuVirus/fmi",
+    "MuVirus/moonfig",
+    "mwqcodex/moonbitSPC",
+    "myc1234567/moonbit-canbus",
+    "MYmodddd/pixelate",
+    "Myytsjj/moonbit-feature-forge",
+    "NaIWaniubi/moonbin",
+    "NaIWaniubi/moonforge",
+    "NekoYume517/recall",
+    "nkwork9999/ayatsumugi",
+    "NoahZhao/moonmanim",
+    "NotYourD3/moon-nacos-client",
+    "Noverberrain/configscope",
+    "noweizongqing/dtbscope",
+    "noweizongqing/numsolve",
+    "nuskey8/raylib",
+    "oboard/apple_silicon_accelerometer",
+    "okMambaOut/moonincidence",
+    "Omochice/pele",
+    "OrisGo/mscan",
+    "pangbit/moonipmi",
+    "pangbit/moonredfish",
+    "pangbit/moonspoa",
+    "peter-jerry-ye/wasi-imports",
+    "phjphj676/moon-online-models",
+    "PingGuoMiaoMiao/moondraw",
+    "PingGuoMiaoMiao/MoonVision",
+    "PixelPoet/pixelate",
+    "pk9993/moonbit-auction",
+    "pla678889/moon-experiment",
+    "posoco/ext-oauth",
+    "ppyq882/moon-privacy-budget",
+    "python123-ops/moon-cv-geometry",
+    "python123-ops/moondeteval",
+    "q2316367743/moonhttp",
+    "qjgqjg/moon-causal",
+    "Qjoy127/moonspectralprep",
+    "QUHONGYE-gif/modelhub",
+    "QuietlyChan/moonai",
+    "QYF795/regolith",
+    "qyt1234567/moonbit-modbus",
+    "riantr/LunaFlow",
+    "riantr/moonbit_doubleML",
+    "riantr/moonbit_dowhy",
+    "riantr/moonbit_fft",
+    "riantr/moonbit_openssh",
+    "riantr/moonbit_static_analysis",
+    "riantr/pyroduct",
+    "riantr/snn_mbt",
+    "riantr/tesseract",
+    "rinnein/dan-any-mbt",
+    "ryota0624/circuit_breaker",
+    "Rz-coder8848/moonbit-genbank",
+    "Rz-coder8848/moonpe",
+    "Sam-Hui-dot/moon-wasm-opt",
+    "Santa968/moonpromql",
+    "sayoi7799/moon_vegalite",
+    "sayoi7799/moon_ycrdt",
+    "sbqrre/moonbit-mcu-hal",
+    "sebastian/http_retry",
+    "shangwuxi/moondiffraction",
+    "shangwuxi/moonradius",
+    "shop1111/moonohos_ohos",
+    "shunge/image",
+    "shunge/moonvision",
+    "soehi/gguf",
+    "soehi/moonlm",
+    "ssqzerz/moonbit-granular",
+    "sssssurf/moonsqlite-inspect",
+    "starAndHonor/flashmoon",
+    "sujy123456/mooncoap",
+    "sundaysebasidian-byte/moonfga",
+    "sundaysebasidian-byte/moon-loglens",
+    "SundayT1998/milvus-client",
+    "superbigcup325/colenc",
+    "SupremeHuaji/MoonElec",
+    "SupremeHuaji/ptime",
+    "Suquster/moonbit-pathfinding",
+    "tc-adventureking/ipset",
+    "thy1016/moonbit-beam-node",
+    "thy1016/moonbit-beam-rpc",
+    "thy1016/moonkcp",
+    "Tino-hue/projdesk-kernel",
+    "tiye/dom-ffi",
+    "tonyfettes/gtk",
+    "tonyfettes/pty",
+    "tonyfettes/raylib",
+    "tonyfettes/raylib-examples",
+    "tonyfettes/soup",
+    "totto2727/geo-mbt",
+    "trail-it/moonpressure",
+    "TryAndRun-TvT/png-moon",
+    "TryAndRun-TvT/tiny-skia-moon",
+    "TWISTY2Ynb/moonbelief",
+    "tyytyy68/moon-bayes-kit",
+    "TZH-nh/moonwire",
+    "unmbt/http-server-mbt",
+    "usersD609/mooncoda",
+    "vectie/mooncast",
+    "vectie/moonclaw",
+    "vectie/moonmoon",
+    "vectie/moontown",
+    "vicTop-cw/fist-mbt",
+    "vicTop-cw/mcp-watcher",
+    "vicTop-cw/RX-MBT",
+    "vitro/engine",
+    "vivid-oi/metricstitch",
+    "walkzzz/agentskills.mbt",
+    "walkzzz/embit",
+    "walkzzz/ghostvalley",
+    "walkzzz/image.commerce",
+    "walkzzz/image.doc",
+    "walkzzz/image.domain",
+    "walkzzz/image.mbt",
+    "walkzzz/image.media",
+    "walkzzz/image.photography",
+    "walkzzz/image.pro",
+    "walkzzz/image.process",
+    "walkzzz/image.vision",
+    "walkzzz/moon-geometry",
+    "walkzzz/owl_mbt",
+    "wallll-wal6/moonkv",
+    "wccerty/moonbit-artboard",
+    "wch6766/moonbit-seismic",
+    "Wchwch777/moonbit-thermal-vision",
+    "wcx789ll/moon-reliability",
+    "wdgodghl/moontopolens",
+    "We1chan/moonhid",
+    "wedarp/moonbit-abc",
+    "WEICZ20/moonbit-computer-interlocking",
+    "weidekais/moonbit-adsorption",
+    "WeiR-h/moonmatbridge",
+    "WGYo90/moonbit-gif",
+    "WilliamZ1008/qtgui",
+    "wjhsb1/time-series-forecasting",
+    "wju-yuki111/moonbit-gffkit",
+    "wjyupl/measure",
+    "wrMamba/moonchoice",
+    "wskwsk68/membrane",
+    "WYT-ai-nb/mooncalguard",
+    "wzzc-dev/moui",
+    "wzzc-dev/moui_cli",
+    "wzzc-dev/moui_p5",
+    "wzzc-dev/moui_studio",
+    "wzzc-dev/window",
+    "xcc-ordinary/moonbit-roaring",
+    "xcc-ordinary/moonexfat",
+    "xianjuanzi/mbt-semver",
+    "XiLaiTL/moobile",
+    "xingwangzhe/files_tree",
+    "xlyyyyyy112/moonbit-mirostat",
+    "xubowen1234/moonharmonics",
+    "yhsrtty/moon-distinct-sketch",
+    "yiii0012/mooniperf",
+    "Yingqingxue/mooncas",
+    "youyong5/deadlineplan",
+    "yujieMamba/moonallen",
+    "Yuxiao-Bot/kernel-svm",
+    "ywz1314/sessionlog",
+    "yyqdbngt/moon_edtf",
+    "yyyt0807/curvefit",
+    "z2823253773-p/moontick",
+    "zc222er/thinfilm_tmm",
+    "Zcxssxx/moonbit-music-theory",
+    "zgfzgf899/moonbit-vector-trace-plan",
+    "Zh666-lab/moonconcept",
+    "Zh666-lab/moontextgrid",
+    "zhangbowen2006/moongate",
+    "zhaoyuanjuns/moonbit_extractor",
+    "zhaoyuanjuns/moongridgym",
+    "zhsyutt/moonbit-lbm",
+    "zhtzht12345678/moonbit-ats-timetable",
+    "zhzh12345678/hrvkit",
+    "Zjfzjf666/radiation",
+    "ZJH-666-ZJH/moonchange",
+    "zjk9993/neighbor_rota",
+    "Zjyyer/moonbit-klt-tracker",
+    "zmjknn/moon_binpack",
+    "zmjknn/moon_sfx",
+    "zploc/loci",
+    "ZSY2221/moon_jpegls",
+    "Zy789kl/moon-change-point"
+  ],
+  "scope": "public README and exported symbol inventory; function implementation semantics require targeted source review; no absolute novelty guarantee"
+}

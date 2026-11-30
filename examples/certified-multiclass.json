@@ -1,0 +1,148 @@
+{
+  "schema": "moonlimit/final-1",
+  "initialization": {
+    "family": "gaussian",
+    "independent": true,
+    "zero_mean": true,
+    "scaling": "fan_in"
+  },
+  "limit": {
+    "channel_width": "infinite",
+    "attention_heads": "infinite",
+    "head_dimension": 2,
+    "order": "topological"
+  },
+  "samples": [
+    [
+      [
+        1.0,
+        0.2
+      ],
+      [
+        0.3,
+        1.1
+      ]
+    ],
+    [
+      [
+        0.8,
+        -0.1
+      ],
+      [
+        -0.2,
+        0.9
+      ]
+    ]
+  ],
+  "labels": [
+    2
+  ],
+  "times": [
+    0,
+    0.5
+  ],
+  "loss": "multiclass_cross_entropy",
+  "graph": [
+    {
+      "id": "stem",
+      "kind": "conv1d",
+      "input": "input",
+      "radius": 1,
+      "wvar": 1.2,
+      "bvar": 0.1
+    },
+    {
+      "id": "activation",
+      "kind": "relu",
+      "input": "stem"
+    },
+    {
+      "id": "branch1",
+      "kind": "conv1d",
+      "input": "activation",
+      "radius": 1,
+      "wvar": 0.7,
+      "bvar": 0.05,
+      "family": "rademacher"
+    },
+    {
+      "id": "branch_activation",
+      "kind": "relu",
+      "input": "branch1"
+    },
+    {
+      "id": "branch2",
+      "kind": "conv1d",
+      "input": "branch_activation",
+      "radius": 1,
+      "wvar": 0.7,
+      "family": "uniform"
+    },
+    {
+      "id": "residual",
+      "kind": "add",
+      "inputs": [
+        "activation",
+        "branch2"
+      ],
+      "coefficients": [
+        0.8944271909999159,
+        0.4472135954999579
+      ]
+    },
+    {
+      "id": "mixed",
+      "kind": "attention",
+      "input": "residual",
+      "qvar": 0.0001,
+      "kvar": 0.0001,
+      "vvar": 0.8,
+      "ovar": 1.0,
+      "mask": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "pool",
+      "kind": "mean_pool",
+      "input": "mixed"
+    },
+    {
+      "id": "readout",
+      "kind": "linear",
+      "input": "pool",
+      "wvar": 0.2
+    }
+  ],
+  "output": "readout",
+  "critical": {
+    "output": "mixed",
+    "low": 0.3,
+    "high": 1.8,
+    "cells": 4,
+    "epsilon": 0.03,
+    "q_low": 1e-05,
+    "q_high": 100.0,
+    "surface": {
+      "feature_low": 0.4,
+      "feature_high": 2.5,
+      "attention_low": 0.4,
+      "attention_high": 2.5,
+      "cells": 3
+    },
+    "refinement_depth": 8
+  },
+  "error_budget": {
+    "kernels": 0.06,
+    "dynamics": 0.1,
+    "max_ode_steps": 256
+  },
+  "classes": 3
+}

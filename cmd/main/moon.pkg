@@ -1,0 +1,6 @@
+import {
+  "001-Elsa/moonlimit" @lib,
+  "moonbitlang/core/env",
+}
+
+pkgtype(kind: "executable")
