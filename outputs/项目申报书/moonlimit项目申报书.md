@@ -1,3 +1,10 @@
+- 参赛者姓名：韩桢
+- 联系电话：17889572851
+- 联系邮箱：766903826@qq.com
+- GitHub 仓库链接：https://github.com/001-Elsa/moonlimit
+- GitLink 仓库链接：https://www.gitlink.org.cn/Hzhhhh/moonlimit
+- Mooncakes.io 链接：https://mooncakes.io/docs/001-Elsa/moonlimit
+
 # moonlimit 申报参考稿
 
 ## 神经网络无限宽极限编译器

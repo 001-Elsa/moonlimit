@@ -27,6 +27,13 @@ jobs:
         run: |
           moon version --all
           moon update
+      - name: Submission gates for all supported backends
+        run: |
+          moon fmt --check
+          moon check --target all --deny-warn
+          moon test --target all --deny-warn
+          moon info
+          moon package
       - name: Check, build, test and independent numerical validation
         run: ./validate.sh
       - name: Ensure generated interfaces and formatting are committed

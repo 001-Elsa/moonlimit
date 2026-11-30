@@ -2,6 +2,8 @@
 
 接收计算图、逐层初始化分布、训练与测试样本，计算 NNGP、按参数组分解的 NTK、核空间训练动力学和初始化临界覆盖。主求解器不建立或训练有限宽网络。最终格式为 `moonlimit/final-1`；数学依据见 [MATH.md](MATH.md)，逐项验收见 [results/acceptance-2026-11-30.md](results/acceptance-2026-11-30.md)。
 
+当前提交验收入口：[ACCEPTANCE.md](ACCEPTANCE.md)，包含全后端检查、环境要求和发布复核地址。
+
 ## 安装与快速开始
 
 需要 MoonBit **0.10.20+65efd5b93** 编译器（对应 moon 0.1.20261104）与 Node.js（建议 22）；独立验证还需要 Python 3.12 与 NumPy。当前依赖 moon_floating 0.3.1 在最新 1.0.0-rc1 编译器下有 Debug 方法兼容错误，因此本项目与 CI 固定使用已验证工具链，不宣称兼容所有最新版本。官方安装脚本支持指定版本：
