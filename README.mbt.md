@@ -4,7 +4,15 @@
 
 ## 安装与快速开始
 
-需要 MoonBit 工具链和 Node.js（建议 22）；独立验证还需要 Python 3.12 与 NumPy。先按 [MoonBit 官方安装说明](https://docs.moonbitlang.com/en/latest/quickstart.html) 安装工具链，并将 `~/.moon/bin` 加入 PATH。
+需要 MoonBit **0.10.20+65efd5b93** 编译器（对应 moon 0.1.20261104）与 Node.js（建议 22）；独立验证还需要 Python 3.12 与 NumPy。当前依赖 moon_floating 0.3.1 在最新 1.0.0-rc1 编译器下有 Debug 方法兼容错误，因此本项目与 CI 固定使用已验证工具链，不宣称兼容所有最新版本。官方安装脚本支持指定版本：
+
+```sh
+curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash -s -- '0.10.20+65efd5b93'
+export PATH="$HOME/.moon/bin:$PATH"
+moon version --all
+```
+
+已有其他 MoonBit 工程时可用安装脚本的 `MOON_HOME` 配置独立目录，并通过 `MOON_BIN` 指向该目录中的 moon，避免替换现用工具链。
 
 ```sh
 git clone https://github.com/001-Elsa/moonlimit.git
