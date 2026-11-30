@@ -1,10 +1,10 @@
 """End-to-end acceptance. Independent spectral and RK4 references; no trained weights."""
-import json, copy, subprocess, math
+import json, copy, subprocess, math, os, shutil
 from fractions import Fraction
 from pathlib import Path
 import numpy as np
 ROOT=Path(__file__).resolve().parents[1]
-MOON=str(Path.home()/'.moon/bin/moon')
+MOON=os.environ.get('MOON_BIN') or shutil.which('moon') or str(Path.home()/'.moon/bin/moon')
 base=json.loads((ROOT/'examples/certified-mixed.json').read_text())
 def run(s):
  return subprocess.run([MOON,'run','--target','js','cmd/main','--',json.dumps(s)],cwd=ROOT,capture_output=True,text=True)
@@ -21,7 +21,10 @@ def check_intervals(x):
   for v in x.values():check_intervals(v)
  elif isinstance(x,list):
   for v in x:check_intervals(v)
-reports={p.stem.removesuffix('-result'):json.loads(p.read_text()) for p in (ROOT/'results').glob('certified*-result.json')}
+expected={p.stem for p in (ROOT/'examples').glob('certified*.json')}
+missing=[name for name in expected if not (ROOT/'results'/f'{name}-result.json').is_file()]
+assert not missing, f'Missing current example results: {missing}; run ./validate.sh'
+reports={name:json.loads((ROOT/'results'/f'{name}-result.json').read_text()) for name in sorted(expected)}
 for name,r in reports.items():
  check_intervals(r)
  assert len(r['layer_trace'])==10
