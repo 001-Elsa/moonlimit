@@ -2,6 +2,34 @@
 
 接收计算图、逐层初始化分布、训练与测试样本，计算 NNGP、按参数组分解的 NTK、核空间训练动力学和初始化临界覆盖。主求解器不建立或训练有限宽网络。最终格式为 `moonlimit/final-1`；数学依据见 [MATH.md](MATH.md)，逐项验收见 [results/acceptance-2026-11-30.md](results/acceptance-2026-11-30.md)。
 
+## 安装与快速开始
+
+需要 MoonBit 工具链和 Node.js（建议 22）；独立验证还需要 Python 3.12 与 NumPy。先按 [MoonBit 官方安装说明](https://docs.moonbitlang.com/en/latest/quickstart.html) 安装工具链，并将 `~/.moon/bin` 加入 PATH。
+
+```sh
+git clone https://github.com/001-Elsa/moonlimit.git
+cd moonlimit
+moon update
+moon check --deny-warn
+moon build --target js
+./run.sh examples/certified-mixed.json > result.json
+```
+
+也可从 [GitLink 的 Hzhhhh/moonlimit](https://www.gitlink.org.cn/Hzhhhh/moonlimit) 克隆。`run.sh` 支持从其他目录调用，输入路径相对于调用者当前目录；可通过 `MOON_BIN` 指定工具链。
+
+现有 MoonBit 项目可执行 `moon add 001-Elsa/moonlimit`，在 `moon.pkg` 添加 `"001-Elsa/moonlimit" @moonlimit` 导入，然后调用 `@moonlimit.compile_final_json(input_json)`。输入输出都是 JSON 字符串，详见本页输入约定；这是分析接口，不会生成或训练有限宽模型。
+
+独立验证环境：
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install numpy==2.2.6
+PYTHON_BIN=python ./validate.sh
+```
+
+[三个完整使用场景](docs/USE_CASES.md) 分别覆盖回归轨迹、分类初始化与临界区域分析；[来源与许可证](THIRD_PARTY.md) 说明依赖、生成材料及复用范围。[持续集成](https://github.com/001-Elsa/moonlimit/actions) 在推送和 PR 时执行检查、JS/Wasm 构建与测试、独立数值验证，并保存运行证据。
+
 ## 一次运行四项输出
 
 ```sh

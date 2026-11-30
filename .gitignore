@@ -14,3 +14,6 @@ results/*
 !results/targeted-audit.json
 !results/validation-receipts.json
 !results/验收报告.html
+
+.venv/
+__pycache__/
