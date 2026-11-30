@@ -1,0 +1,43 @@
+name: Check, build and validate
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install MoonBit
+        run: |
+          curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash
+          echo "$HOME/.moon/bin" >> "$GITHUB_PATH"
+      - name: Install validation dependency
+        run: python -m pip install numpy==2.2.6
+      - name: Resolve packages and record toolchain
+        run: |
+          moon version --all
+          moon update
+      - name: Check, build, test and independent numerical validation
+        run: ./validate.sh
+      - name: Ensure generated interfaces and formatting are committed
+        run: git diff --exit-code -- '*.mbt' '*.mbti' moon.mod moon.pkg cmd/main/moon.pkg
+      - name: Save reproducibility evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: acceptance-evidence
+          path: |
+            results/validation-receipts.json
+            results/validation-environment.json
+            results/*-result.json
+            results/*-check.json
