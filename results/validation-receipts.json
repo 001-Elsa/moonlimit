@@ -6,7 +6,7 @@
     ],
     "exit_code": 0,
     "stdout": "",
-    "stderr": "Finished. moon: ran 8 tasks, now up to date\n"
+    "stderr": "Finished. moon: no work to do\n"
   },
   {
     "command": [
@@ -15,7 +15,7 @@
     ],
     "exit_code": 0,
     "stdout": "",
-    "stderr": "Finished. moon: ran 11 tasks, now up to date\n"
+    "stderr": "Finished. moon: no work to do\n"
   },
   {
     "command": [
@@ -25,6 +25,28 @@
     ],
     "exit_code": 0,
     "stdout": "",
+    "stderr": "Finished. moon: ran 11 tasks, now up to date\n"
+  },
+  {
+    "command": [
+      "/Users/hanzhen09/.moon/bin/moon",
+      "build",
+      "--target",
+      "js"
+    ],
+    "exit_code": 0,
+    "stdout": "Artifacts:\n  001-Elsa/moonlimit/cmd/main  js  /Users/hanzhen09/Desktop/moonbit11\u67083/_build/js/debug/build/cmd/main/main.js\n",
+    "stderr": "Finished. moon: no work to do\n"
+  },
+  {
+    "command": [
+      "/Users/hanzhen09/.moon/bin/moon",
+      "build",
+      "--target",
+      "wasm"
+    ],
+    "exit_code": 0,
+    "stdout": "Artifacts:\n  001-Elsa/moonlimit/cmd/main  wasm  /Users/hanzhen09/Desktop/moonbit11\u67083/_build/wasm/debug/build/cmd/main/main.wasm\n",
     "stderr": "Finished. moon: ran 9 tasks, now up to date\n"
   },
   {
@@ -35,7 +57,7 @@
       "js"
     ],
     "exit_code": 0,
-    "stdout": "Total tests: 25, passed: 25, failed: 0.\n",
+    "stdout": "Total tests: 26, passed: 26, failed: 0.\n",
     "stderr": ""
   },
   {
@@ -46,7 +68,16 @@
       "wasm"
     ],
     "exit_code": 0,
-    "stdout": "Total tests: 25, passed: 25, failed: 0.\n",
+    "stdout": "Total tests: 26, passed: 26, failed: 0.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/Users/hanzhen09/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "validation/cli-check.py"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS: caller-relative input, spaces, JSON output, missing input/tool and arity\n",
     "stderr": ""
   },
   {
